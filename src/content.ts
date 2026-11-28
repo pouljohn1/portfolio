@@ -649,9 +649,6 @@ export const content = {
       heroImage: "guess",
       heroAlt: "Grafika Familijnej Gry z prowadzącym i tablicą odpowiedzi na pytanie o rzeczy zabierane na plażę",
       video: {
-        eyebrow: "Zobacz grę w ruchu",
-        title: "Od pojedynku po telewizor",
-        description: "W 30 sekund: pojedynek z inną rodziną, mapa Solo, pytanie dnia i wspólna gra na telewizorze, w której telefon jest pilotem. To film z App Store, najlepiej oglądać go z dźwiękiem.",
         src: "/videos/familijna-gra/preview-pl.mp4",
         poster: "/images/familijna-gra/preview-pl.webp",
         label: "Film prezentujący Familijną Grę z App Store",
