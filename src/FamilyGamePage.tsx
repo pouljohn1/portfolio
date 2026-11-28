@@ -38,6 +38,22 @@ export function FamilyGamePage({ locale }: { locale: Locale }) {
         ) : null}
       </section>
 
+      {t.video ? (
+        <section className="mt-20 grid items-center gap-10 rounded-3xl border border-border bg-secondary/30 p-6 sm:p-10 md:mt-24 md:grid-cols-[0.85fr_1.15fr] md:gap-14" aria-labelledby="family-video">
+          <figure className="mx-auto w-full max-w-[280px]">
+            <video key={locale} controls playsInline preload="none" poster={t.video.poster} width="720" height="1560" aria-label={t.video.label} className="block h-auto w-full rounded-2xl bg-[#14d9e3]">
+              <source src={t.video.src} type="video/mp4" />
+              <a href={t.video.src}>{t.video.fallback}</a>
+            </video>
+          </figure>
+          <div>
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">{t.video.eyebrow}</p>
+            <h2 id="family-video" className="text-3xl font-light tracking-tight sm:text-4xl">{t.video.title}</h2>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{t.video.description}</p>
+          </div>
+        </section>
+      ) : null}
+
       <section className="mt-20 border-t border-border pt-10 md:mt-24" aria-labelledby="family-how">
         <div className="mb-9 flex flex-wrap items-baseline justify-between gap-3">
           <h2 id="family-how" className="text-2xl font-light tracking-tight">{t.howTitle}</h2>

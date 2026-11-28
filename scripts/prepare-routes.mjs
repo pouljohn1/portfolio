@@ -74,8 +74,8 @@ const pages = [
       en: "Family Showdown - a family guessing game for iPhone",
     },
     description: {
-      pl: "Familijna Gra — quiz na iPhone’a: pytanie dnia, wyzwania Solo, pojedynki online i gra z botem bez internetu. Zgaduj odpowiedzi i zdobywaj punkty.",
-      en: "Family Showdown - a family guessing game for iPhone with a Daily Question, Solo challenges, online duels and offline bot matches.",
+      pl: "Familijna Gra - quiz na iPhone’a: pytanie dnia, wyzwania Solo, pojedynki online, gra z botem bez internetu i na telewizorze. Zgaduj odpowiedzi i zdobywaj punkty.",
+      en: "Family Showdown - a family guessing game for iPhone with a Daily Question, Solo challenges, online duels, offline bot matches and play on your TV.",
     },
   },
   {
