@@ -37,6 +37,7 @@ Zmiana zbieranych danych w aplikacji (SDK, analityka, reklamy, zakupy) wymaga ak
 - `pnpm build` buduje `dist/`. `pnpm run deploy` buduje i publikuje przez `wrangler deploy`. Push na GitHub niczego nie publikuje.
 - Podgląd przed publikacją: `pnpm preview` lokalnie albo `https://pjanecze-xyz.pjanecze.workers.dev`.
 - `www.pjanecze.xyz` obsługuje osobny Worker `pjanecze-xyz-www-redirect` (`workers/www-redirect/`), który przekierowuje 301 na domenę główną z zachowaniem ścieżki. Publikacja: `pnpm exec wrangler deploy -c workers/www-redirect/wrangler.jsonc`.
+- Filmy są w `public/videos/<projekt>/`, najwyżej 25 MiB na plik (limit static assets). Safari i iOS odtwarzają je tylko z odpowiedziami 206, których static assets nie dają, więc `/videos/*` obsługuje `workers/video-ranges/index.js` (`run_worker_first` w `wrangler.jsonc`). Po publikacji sprawdź: `curl -s -o /dev/null -w '%{http_code}' -r 0-1 <adres filmu>` ma dać `206`.
 - `public/_headers` ustawia roczny cache `immutable` dla `/assets/*` (pliki z hashem). HTML i pozostałe pliki są rewalidowane przy każdym żądaniu, więc nowa wersja jest widoczna od razu.
 - Publikacja jest operacją zewnętrzną: wykonuj ją tylko na prośbę użytkownika.
 
