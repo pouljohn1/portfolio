@@ -32,6 +32,7 @@ export const content = {
       lighter: "Lighter support and privacy policy.",
       lighterApp: "Lighter Simulator - 3D lighters, Twin Jet torches and a Studio for your own designs on iPhone and iPad.",
       cachelift: "CacheLift - a free macOS app to find app caches, old downloads and unused files, review their risks and choose what to clean.",
+      cacheliftPrivacy: "Privacy policy for CacheLift and CacheLift Lite, including disk access and optional usage and crash reports.",
       family: "Family Showdown support and privacy policy. Published in Poland as Familijna Gra.",
       familyGame: "Family Showdown - a family guessing game for iPhone with a Daily Question, Solo challenges, online duels, offline bot matches and play on your TV.",
     },
@@ -145,7 +146,41 @@ export const content = {
       supportTitle: "Questions or feedback?",
       supportDescription: "CacheLift is made by Paweł Janeczek. Get in touch if you have a question or a suggestion.",
       contact: "Email the developer",
+      privacy: "Privacy policy",
       footerName: "CacheLift · Paweł Janeczek",
+    },
+    cacheliftPrivacy: {
+      title: "CacheLift Privacy Policy",
+      updated: "Last updated December 1, 2026",
+      editions: "This policy covers CacheLift, the Developer ID-signed DMG from this website, and CacheLift Lite, the free, sandboxed edition from the Mac App Store.",
+      sections: [
+        {
+          title: "What stays on your Mac",
+          paragraphs: [
+            "Both editions scan and clean files on your Mac. CacheLift Lite asks you to select your startup disk (usually Macintosh HD) in a macOS open panel. It stores that permission on your Mac for future scans.",
+            "Neither edition has accounts or ads, and neither tracks you across apps or websites. CacheLift excludes file paths, file, folder and project names, names of apps found on disk, volume names, hostnames, account names, search text, and scanner or cleaner messages from its report fields. A system-generated crash stack trace can contain a path if macOS was handling one when the app crashed.",
+          ],
+        },
+        {
+          title: "Your choice to share reports",
+          paragraphs: [
+            "Anonymous usage and crash reports are off by default. Nothing is sent to Firebase until you choose Share Reports at first launch or turn on \"Share anonymous usage and crash reports\" in Settings. Choose Don't Share to keep reports off. You can stop sharing at any time using the same switch.",
+            "Only the Developer ID-signed CacheLift release and the Mac App Store-signed copy of CacheLift Lite can send reports. Debug and local builds never send them. Crashes that happen before you agree to share reports are never uploaded.",
+          ],
+        },
+        {
+          title: "What reports contain",
+          paragraphs: [
+            "Usage reports contain app and macOS versions, processor architecture, launch and update events, feature and settings choices, and scan and cleanup results. Results include timings, counts, size ranges, Full Disk Access status, and fixed scanner, risk and error labels. Lite can also report when you grant access to the startup disk.",
+            "Crash reports include a stack trace and the app version, macOS version and device model. Reports about failed scans and safety checks contain only a fixed error label and, when available, the scanner key.",
+          ],
+        },
+      ],
+      googleTitle: "Who receives reports",
+      google: "Reports go to Google's Firebase Analytics and Firebase Crashlytics. Firebase also collects standard events such as session starts and screen views, an app instance ID it generates, the OS version, device model and language. Google says it uses the IP address to estimate a general location and then discards it. CacheLift supplies no user ID, hardware ID or advertising ID and keeps ad personalization off.",
+      googleLink: "Privacy and security in Firebase",
+      contactTitle: "Contact",
+      contactBeforeEmail: "For privacy questions, email Paweł Janeczek at ",
     },
     domalert: {
       title: "DomAlert",
@@ -418,6 +453,7 @@ export const content = {
       lighter: "Wsparcie i polityka prywatności aplikacji Lighter.",
       lighterApp: "Lighter Simulator - zapalniczki 3D, palniki Twin Jet i Studio do własnych projektów na iPhone’a i iPada.",
       cachelift: "CacheLift - darmowa aplikacja na Maca. Znajdź pamięć podręczną aplikacji, stare pobrane pliki i pozostałości, sprawdź ryzyko i wybierz, co usunąć.",
+      cacheliftPrivacy: "Polityka prywatności CacheLift i CacheLift Lite, w tym dostęp do dysku oraz opcjonalne raporty o użyciu i awariach.",
       family: "Wsparcie i polityka prywatności aplikacji Familijna Gra.",
       familyGame: "Familijna Gra - quiz na iPhone’a: pytanie dnia, wyzwania Solo, pojedynki online, gra z botem bez internetu i na telewizorze. Zgaduj odpowiedzi i zdobywaj punkty.",
     },
@@ -531,7 +567,41 @@ export const content = {
       supportTitle: "Pytania lub pomysły?",
       supportDescription: "Twórcą CacheLift jest Paweł Janeczek. Napisz, jeśli masz pytanie lub sugestię.",
       contact: "Napisz do twórcy",
+      privacy: "Polityka prywatności",
       footerName: "CacheLift · Paweł Janeczek",
+    },
+    cacheliftPrivacy: {
+      title: "Polityka prywatności CacheLift",
+      updated: "Ostatnia aktualizacja 1 grudnia 2026 r.",
+      editions: "Ta polityka dotyczy CacheLift, czyli wersji DMG podpisanej certyfikatem Developer ID i dostępnej na tej stronie, oraz CacheLift Lite, darmowej wersji z Mac App Store, która działa w piaskownicy systemu macOS.",
+      sections: [
+        {
+          title: "Co zostaje na Twoim Macu",
+          paragraphs: [
+            "Obie wersje skanują i czyszczą pliki na Twoim Macu. CacheLift Lite prosi o wybranie dysku startowego (zwykle Macintosh HD) w oknie wyboru systemu macOS. Aplikacja zapisuje to uprawnienie na Macu na potrzeby kolejnych skanów.",
+            "Żadna z wersji nie ma kont ani reklam i nie śledzi Cię w innych aplikacjach ani na stronach internetowych. CacheLift nie dodaje do raportów ścieżek do plików, nazw plików, folderów i projektów, nazw aplikacji znalezionych na dysku, nazw woluminów, hostów i kont, tekstu z pola filtrowania ani komunikatów skanowania lub czyszczenia. Ślad stosu awarii wygenerowany przez system może zawierać ścieżkę, jeśli macOS obsługiwał ją w chwili awarii.",
+          ],
+        },
+        {
+          title: "Zgoda na wysyłanie raportów",
+          paragraphs: [
+            "Anonimowe raporty o użyciu i awariach są domyślnie wyłączone. Aplikacja nie wysyła nic do Firebase, dopóki nie wybierzesz „Share Reports” przy pierwszym uruchomieniu albo nie włączysz opcji „Share anonymous usage and crash reports” w ustawieniach. Wybierz „Don't Share”, aby pozostawić raporty wyłączone. W każdej chwili możesz zatrzymać wysyłanie tym samym przełącznikiem.",
+            "Raporty mogą wysyłać tylko wydanie CacheLift podpisane certyfikatem Developer ID i wersja CacheLift Lite z podpisem Mac App Store. Kompilacje deweloperskie i lokalne nie wysyłają raportów. Aplikacja nie przesyła raportów o awariach sprzed udzielenia zgody.",
+          ],
+        },
+        {
+          title: "Co zawierają raporty",
+          paragraphs: [
+            "Raporty o użyciu zawierają wersje aplikacji i macOS, architekturę procesora, informacje o uruchomieniach i aktualizacjach, użytych funkcjach, wybranych ustawieniach oraz wynikach skanowania i czyszczenia. Wyniki obejmują czasy, liczby, przedziały rozmiarów, stan pełnego dostępu do dysku oraz oznaczenia skanerów, ryzyka i błędów z ustalonej listy. CacheLift Lite może też zgłosić, że przyznano dostęp do dysku startowego.",
+            "Raporty o awariach zawierają ślad stosu, wersję aplikacji, wersję macOS i model urządzenia. Raporty o nieudanych skanach i operacjach zablokowanych przez zabezpieczenia zawierają tylko ustalone oznaczenie błędu i, jeśli jest dostępny, identyfikator skanera.",
+          ],
+        },
+      ],
+      googleTitle: "Kto otrzymuje raporty",
+      google: "Raporty trafiają do usług Google Firebase Analytics i Firebase Crashlytics. Firebase zbiera też standardowe zdarzenia, takie jak rozpoczęcie sesji i wyświetlenia ekranów, oraz identyfikator instalacji generowany przez Firebase, wersję systemu, model urządzenia i język. Według Google adres IP służy do ustalenia przybliżonej lokalizacji, po czym jest odrzucany. CacheLift nie przekazuje identyfikatora użytkownika, sprzętu ani identyfikatora reklamowego i ma wyłączoną personalizację reklam.",
+      googleLink: "Prywatność i bezpieczeństwo w Firebase",
+      contactTitle: "Kontakt",
+      contactBeforeEmail: "W sprawach prywatności napisz do Pawła Janeczka na adres ",
     },
     domalert: {
       title: "DomAlert",

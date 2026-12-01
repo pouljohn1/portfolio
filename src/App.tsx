@@ -9,7 +9,7 @@ import { FamilyGamePage } from "./FamilyGamePage"
 import { LighterPage } from "./LighterPage"
 import { CacheLiftPage } from "./CacheLiftPage"
 
-type Page = "home" | "domalert" | "lighter" | "lighterApp" | "family" | "familyGame" | "cachelift"
+type Page = "home" | "domalert" | "lighter" | "lighterApp" | "family" | "familyGame" | "cachelift" | "cacheliftPrivacy"
 
 function currentPage(pathname: string): Page {
   const path = pathname.replace(/^\/(en|pl)(?=\/|$)/, "").replace(/\/$/, "")
@@ -17,6 +17,7 @@ function currentPage(pathname: string): Page {
   if (path === "/lighter-support") return "lighter"
   if (path === "/lighter") return "lighterApp"
   if (path === "/cachelift") return "cachelift"
+  if (path === "/cachelift/privacy") return "cacheliftPrivacy"
   if (path === "/familijna-gra") return "familyGame"
   if (path === "/familijna-gra-support" || familyPolicyVersions.some((version) => path === `/familijna-gra-support/${version}`)) return "family"
   return "home"
@@ -47,6 +48,7 @@ function localizedPath(locale: Locale, page: Page) {
     lighter: "/lighter-support",
     lighterApp: "/lighter",
     cachelift: "/cachelift",
+    cacheliftPrivacy: "/cachelift/privacy/",
     family: "/familijna-gra-support",
     familyGame: "/familijna-gra",
   }[page]
@@ -61,7 +63,7 @@ export function App() {
 
   useEffect(() => {
     document.documentElement.lang = locale
-    document.title = `${page === "home" ? "Paweł Janeczek" : t[page].title} — Portfolio`
+    document.title = page === "cacheliftPrivacy" ? t.cacheliftPrivacy.title : `${page === "home" ? "Paweł Janeczek" : t[page].title} — Portfolio`
     document.querySelector('meta[name="description"]')?.setAttribute("content", t.meta[page])
   }, [locale, page, t])
 
@@ -75,7 +77,7 @@ export function App() {
 
   return (
     <PageShell locale={locale} page={page}>
-      {page === "cachelift" ? <CacheLiftPage locale={locale} /> : page === "domalert" ? <DomAlertPage locale={locale} /> : page === "lighter" ? <LighterSupportPage locale={locale} /> : page === "lighterApp" ? <LighterPage locale={locale} /> : page === "familyGame" ? <FamilyGamePage locale={locale} /> : page === "family" ? <FamilySupportPage locale={locale} version={familyPolicyVersion(location.pathname)} /> : <HomePage locale={locale} />}
+      {page === "cacheliftPrivacy" ? <CacheLiftPrivacyPage locale={locale} /> : page === "cachelift" ? <CacheLiftPage locale={locale} /> : page === "domalert" ? <DomAlertPage locale={locale} /> : page === "lighter" ? <LighterSupportPage locale={locale} /> : page === "lighterApp" ? <LighterPage locale={locale} /> : page === "familyGame" ? <FamilyGamePage locale={locale} /> : page === "family" ? <FamilySupportPage locale={locale} version={familyPolicyVersion(location.pathname)} /> : <HomePage locale={locale} />}
     </PageShell>
   )
 }
@@ -334,6 +336,36 @@ function ExternalTextLink({ href, children }: { href: string; children: ReactNod
 
 function GoogleAdsPrivacyLink({ children }: { children: ReactNode }) {
   return <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-foreground underline underline-offset-4 hover:no-underline">{children}</a>
+}
+
+function CacheLiftPrivacyPage({ locale }: { locale: Locale }) {
+  const t = content[locale].cacheliftPrivacy
+  return (
+    <SupportLayout locale={locale}>
+      <header id="policy" className="scroll-mt-8">
+        <h1 className="mb-4 text-4xl font-extralight tracking-tight text-foreground md:text-5xl">{t.title}</h1>
+        <p className="mb-4 text-sm">{t.updated}</p>
+        <p>{t.editions}</p>
+      </header>
+      {t.sections.map(({ title, paragraphs }) => (
+        <section key={title}>
+          <h2 className="mb-4 text-xl font-light text-foreground">{title}</h2>
+          <div className="space-y-4">
+            {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          </div>
+        </section>
+      ))}
+      <section>
+        <h2 className="mb-4 text-xl font-light text-foreground">{t.googleTitle}</h2>
+        <p className="mb-4">{t.google}</p>
+        <p><GooglePrivacyLink>{t.googleLink}</GooglePrivacyLink></p>
+      </section>
+      <section>
+        <h2 className="mb-4 text-xl font-light text-foreground">{t.contactTitle}</h2>
+        <p>{t.contactBeforeEmail}<MailLink />.</p>
+      </section>
+    </SupportLayout>
+  )
 }
 
 function LighterSupportPage({ locale }: { locale: Locale }) {

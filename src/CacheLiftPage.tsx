@@ -133,9 +133,12 @@ export function CacheLiftPage({ locale }: { locale: Locale }) {
       <section className="mt-16 border-t border-border pt-8" aria-labelledby="cachelift-support">
         <h2 id="cachelift-support" className="mb-3 text-xl font-light">{t.supportTitle}</h2>
         <p className="mb-5 max-w-xl text-sm leading-relaxed text-muted-foreground">{t.supportDescription}</p>
-        <a href="mailto:pjanecze@gmail.com" className="inline-flex items-center gap-2 text-sm hover:underline hover:underline-offset-4">
-          <Mail className="size-4" aria-hidden="true" />{t.contact}<ArrowUpRight className="size-3.5" aria-hidden="true" />
-        </a>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
+          <a href="mailto:pjanecze@gmail.com" className="inline-flex items-center gap-2 hover:underline hover:underline-offset-4">
+            <Mail className="size-4" aria-hidden="true" />{t.contact}<ArrowUpRight className="size-3.5" aria-hidden="true" />
+          </a>
+          <Link to={`/${locale}/cachelift/privacy/`} className="underline underline-offset-4 hover:no-underline">{t.privacy}</Link>
+        </div>
       </section>
 
       <footer className="mt-14 border-t border-border pt-6 text-sm text-muted-foreground">{t.footerName}</footer>
