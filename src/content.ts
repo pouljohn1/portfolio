@@ -297,7 +297,12 @@ export const content = {
       highlights: ["Daily Question", "Solo campaign", "Online duels", "Play on TV"],
       heroImage: "en-guess",
       heroAlt: "Family Showdown promotional image with the host and a board asking what we take to the beach",
-      video: null,
+      video: {
+        src: "/videos/familijna-gra/preview-en.mp4",
+        poster: "/images/familijna-gra/preview-en.webp",
+        label: "Family Showdown App Store preview",
+        fallback: "Download the preview video",
+      },
       howTitle: "One board. Plenty of ideas.",
       howSubtitle: "Up to five rounds. Every answer counts.",
       steps: [
