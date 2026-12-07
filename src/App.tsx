@@ -27,7 +27,8 @@ function currentPage(pathname: string): Page {
 // 1.1 also covers app version 1.1.1; 1.2 adds the "Someone's waiting" signal (Convex); 1.3 adds answer statistics and the Daily Question;
 // 1.5 adds the family avatar, the public family ID and the family link on the Daily Question leaderboards;
 // 1.6 adds playing on a TV (Google Cast and AirPlay).
-const familyPolicyVersions = ["1.1", "1.2", "1.3", "1.5", "1.6"] as const
+// 1.8 adds rating questions with a thumb up or down (anonymous totals in Convex).
+const familyPolicyVersions = ["1.1", "1.2", "1.3", "1.5", "1.6", "1.8"] as const
 type FamilyPolicyVersion = "1.0" | (typeof familyPolicyVersions)[number]
 
 function familyPolicyVersion(pathname: string): FamilyPolicyVersion {
@@ -408,7 +409,7 @@ function LighterSupportPage({ locale }: { locale: Locale }) {
 
 function FamilySupportPage({ locale, version }: { locale: Locale; version: FamilyPolicyVersion }) {
   const family = content[locale].family
-  const overrides = version === "1.0" ? family.policy10 : version === "1.1" ? family.policy11 : version === "1.2" ? family.policy12 : version === "1.3" ? family.policy13 : version === "1.5" ? family.policy15 : {}
+  const overrides = version === "1.0" ? family.policy10 : version === "1.1" ? family.policy11 : version === "1.2" ? family.policy12 : version === "1.3" ? family.policy13 : version === "1.5" ? family.policy15 : version === "1.6" ? family.policy16 : {}
   const t = { ...family, ...overrides }
   return (
     <SupportLayout locale={locale}>

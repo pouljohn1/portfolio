@@ -12,6 +12,20 @@ const familyGameData13En = {
     "The Full Game purchase is handled by Apple through the App Store. We do not receive card details or a billing address. The app checks with the App Store whether the purchase is active and stores that information on the device.",
 }
 
+// Answer statistics text from policy 1.3 to 1.6, before question ratings (app 1.8).
+const familyStats16En = {
+  statsTitle: "Answer statistics",
+  stats:
+    "To improve questions and the list of accepted answers, the app sends anonymous, aggregated answer statistics to our service run by Convex, Inc. in the United States: for each question, the number of attempts and answers, which answer cards were found, and the text of wrong answers in normalized form (lowercase, without diacritics or punctuation). Only guesses made on your device are counted: in Solo, in the Daily Question and in Duels against the bot; in online Duels, the host's device reports the guesses of both players. The statistics contain no player, Game Center, iCloud, device or match identifier, and the service keeps only totals per question and per wrong answer, with the time each answer was last seen. Answers longer than 60 characters or containing five or more digits in a row are never sent. As with any online service, Convex processes the connection's IP address to deliver it. Transfers to the United States are covered by the EU Standard Contractual Clauses in Convex's data processing terms.",
+}
+
+// Answer statistics text from policy 1.3 to 1.6, before question ratings (app 1.8) (pl).
+const familyStats16Pl = {
+  statsTitle: "Statystyki odpowiedzi",
+  stats:
+    "Aby poprawiać pytania i listę akceptowanych odpowiedzi, aplikacja wysyła anonimowe, zagregowane statystyki odpowiedzi do naszej usługi prowadzonej przez Convex, Inc. w Stanach Zjednoczonych: dla każdego pytania liczbę podejść i odpowiedzi, odkryte karty oraz treść błędnych odpowiedzi w znormalizowanej postaci (małe litery, bez polskich znaków i interpunkcji). Liczymy tylko strzały z Twojego urządzenia: w Solo, w pytaniu dnia i w pojedynkach z botem; w pojedynkach online urządzenie gospodarza przekazuje strzały obu graczy. Statystyki nie zawierają identyfikatora gracza, Game Center, iCloud, urządzenia ani meczu, a usługa przechowuje tylko sumy dla pytania i dla każdej błędnej odpowiedzi wraz z czasem jej ostatniego wystąpienia. Odpowiedzi dłuższe niż 60 znaków lub zawierające ciąg co najmniej pięciu cyfr nigdy nie są wysyłane. Jak każda usługa online, Convex przetwarza adres IP połączenia, aby je obsłużyć. Przekazywanie danych do Stanów Zjednoczonych zabezpieczają standardowe klauzule umowne UE w warunkach przetwarzania danych Convex.",
+}
+
 // Family Showdown game data and purchase texts from policy 1.3, shared by the older policy pages (pl).
 const familyGameData13Pl = {
   gameDataOne:
@@ -345,7 +359,7 @@ export const content = {
       contactTitle: "Contact",
       contactBeforeEmail: "If you have a problem with the game or a question about your data, email ",
       privacyTitle: "Privacy Policy",
-      updated: "Last updated: November 24, 2026",
+      updated: "Last updated: December 7, 2026",
       appliesTo: "Applies to app version",
       ownerTitle: "Who is responsible for the app",
       ownerBeforeEmail: "Family Showdown (Familijna Gra in Poland) is operated by Paweł Janeczek. For privacy questions, contact me at ",
@@ -372,9 +386,9 @@ export const content = {
       liveTitle: "Someone's waiting alerts",
       live:
         "When you search for an online opponent, the app tells our signalling service, run by Convex, Inc. in the United States, that someone is searching in your language pool, so players who have the app open can see an anonymous “Someone's waiting” banner and join you through Game Center. To prevent misuse, the app sends Apple's Game Center identity proof. The service checks it with Apple's certificates and keeps only a one-way hash of your Game Center identifier, the language pool and the time. Other players never see who is searching. An entry is deleted when you stop searching, start a match or leave the app, and about 25 seconds after the app stops responding. Counters that limit how often an account can search or join are deleted within two hours. Seeing the banner sends no identifier; as with any online service, Convex processes the connection's IP address to deliver it. You can turn the banner off in Settings. Transfers to the United States are covered by the EU Standard Contractual Clauses in Convex's data processing terms.",
-      statsTitle: "Answer statistics",
+      statsTitle: "Answer statistics and question ratings",
       stats:
-        "To improve questions and the list of accepted answers, the app sends anonymous, aggregated answer statistics to our service run by Convex, Inc. in the United States: for each question, the number of attempts and answers, which answer cards were found, and the text of wrong answers in normalized form (lowercase, without diacritics or punctuation). Only guesses made on your device are counted: in Solo, in the Daily Question and in Duels against the bot; in online Duels, the host's device reports the guesses of both players. The statistics contain no player, Game Center, iCloud, device or match identifier, and the service keeps only totals per question and per wrong answer, with the time each answer was last seen. Answers longer than 60 characters or containing five or more digits in a row are never sent. As with any online service, Convex processes the connection's IP address to deliver it. Transfers to the United States are covered by the EU Standard Contractual Clauses in Convex's data processing terms.",
+        "To improve questions and the list of accepted answers, the app sends anonymous, aggregated answer statistics to our service run by Convex, Inc. in the United States: for each question, the number of attempts and answers, which answer cards were found, and the text of wrong answers in normalized form (lowercase, without diacritics or punctuation). Only guesses made on your device are counted: in Solo, in the Daily Question and in Duels against the bot; in online Duels, the host's device reports the guesses of both players. The statistics contain no player, Game Center, iCloud, device or match identifier, and the service keeps only totals per question and per wrong answer, with the time each answer was last seen. After a Duel round and on the Daily Question result you can also rate the question with a thumb up or down. The rating is remembered on your device, so you can change or withdraw it, and only the change is sent: the service keeps just the total of thumbs up and down for each question, with no player, Game Center, iCloud, device or match identifier. Answers longer than 60 characters or containing five or more digits in a row are never sent. As with any online service, Convex processes the connection's IP address to deliver it. Transfers to the United States are covered by the EU Standard Contractual Clauses in Convex's data processing terms.",
       dailyTitle: "Daily Question",
       daily:
         "The day's boards are downloaded from our content server, like question packs; the request contains no player data. Your daily results, streak and reminder settings stay on your device. If you turn on the reminder, the app schedules a local notification on your device and sends nothing to us. When you are signed in to Game Center, your best streak and your weekly Daily Question score are reported to Game Center leaderboards. If your family name is reserved through iCloud, the score also carries a short form of your family ID. This lets the leaderboards show your family name and avatar instead of your Game Center name; the Friends view also shows your Game Center name. Other players can see these entries.",
@@ -394,16 +408,23 @@ export const content = {
       tvCastDeviceUrl: "https://support.google.com/googlecast/answer/6076570?hl=en",
       tvAnalytics:
         "Subject to the settings described in “Analytics and diagnostics”, the app may record TV connection, match start and finish, and free match usage events in Firebase. If you use Game Center, the app may sync achievement progress for TV matches with Game Center.",
+      // Policy for app versions 1.6 and 1.7 at /familijna-gra-support/1.6/: the 1.8 text without question ratings.
+      policy16: {
+        updated: "Last updated: November 24, 2026",
+        ...familyStats16En,
+      },
       // Policy for app version 1.5 at /familijna-gra-support/1.5/: the 1.6 text without playing on a TV.
       policy15: {
         updated: "Last updated: November 20, 2026",
         tv: "",
+        ...familyStats16En,
       },
       // Policy for app version 1.3 at /familijna-gra-support/1.3/.
       policy13: {
         updated: "Last updated: November 12, 2026",
         tv: "",
         ...familyGameData13En,
+        ...familyStats16En,
         daily:
           "The day's boards are downloaded from our content server, like question packs; the request contains no player data. Your daily results, streak and reminder settings stay on your device. If you turn on the reminder, the app schedules a local notification on your device and sends nothing to us. When you are signed in to Game Center, your best streak and your weekly Daily Question score are reported to Game Center leaderboards, where other players can see them with your Game Center name.",
       },
@@ -771,7 +792,7 @@ export const content = {
       contactTitle: "Kontakt",
       contactBeforeEmail: "Jeśli masz problem z grą lub pytanie dotyczące danych, napisz na ",
       privacyTitle: "Polityka prywatności",
-      updated: "Ostatnia aktualizacja: 24 listopada 2026 r.",
+      updated: "Ostatnia aktualizacja: 7 grudnia 2026 r.",
       appliesTo: "Dotyczy wersji aplikacji",
       ownerTitle: "Kto odpowiada za aplikację",
       ownerBeforeEmail:
@@ -799,9 +820,9 @@ export const content = {
       liveTitle: "Powiadomienia „Ktoś szuka rywala”",
       live:
         "Gdy szukasz przeciwnika online, aplikacja informuje naszą usługę sygnalizacji, prowadzoną przez Convex, Inc. w Stanach Zjednoczonych, że ktoś szuka gry w Twojej puli językowej. Dzięki temu gracze z otwartą aplikacją widzą anonimowy baner „Ktoś szuka rywala” i mogą dołączyć do Ciebie przez Game Center. Aby zapobiec nadużyciom, aplikacja wysyła potwierdzenie tożsamości Game Center od Apple. Usługa sprawdza je certyfikatami Apple i zapisuje tylko jednokierunkowy skrót identyfikatora Game Center, pulę językową i czas. Inni gracze nie widzą, kto szuka. Wpis jest usuwany, gdy przestajesz szukać, zaczynasz mecz lub wychodzisz z aplikacji, oraz po około 25 sekundach, gdy aplikacja przestanie odpowiadać. Liczniki ograniczające, jak często konto może szukać lub dołączać, są usuwane w ciągu dwóch godzin. Wyświetlanie banera nie wysyła żadnego identyfikatora; jak każda usługa online, Convex przetwarza adres IP połączenia, aby je obsłużyć. Baner możesz wyłączyć w ustawieniach. Przekazywanie danych do Stanów Zjednoczonych zabezpieczają standardowe klauzule umowne UE w warunkach przetwarzania danych Convex.",
-      statsTitle: "Statystyki odpowiedzi",
+      statsTitle: "Statystyki odpowiedzi i ocena pytań",
       stats:
-        "Aby poprawiać pytania i listę akceptowanych odpowiedzi, aplikacja wysyła anonimowe, zagregowane statystyki odpowiedzi do naszej usługi prowadzonej przez Convex, Inc. w Stanach Zjednoczonych: dla każdego pytania liczbę podejść i odpowiedzi, odkryte karty oraz treść błędnych odpowiedzi w znormalizowanej postaci (małe litery, bez polskich znaków i interpunkcji). Liczymy tylko strzały z Twojego urządzenia: w Solo, w pytaniu dnia i w pojedynkach z botem; w pojedynkach online urządzenie gospodarza przekazuje strzały obu graczy. Statystyki nie zawierają identyfikatora gracza, Game Center, iCloud, urządzenia ani meczu, a usługa przechowuje tylko sumy dla pytania i dla każdej błędnej odpowiedzi wraz z czasem jej ostatniego wystąpienia. Odpowiedzi dłuższe niż 60 znaków lub zawierające ciąg co najmniej pięciu cyfr nigdy nie są wysyłane. Jak każda usługa online, Convex przetwarza adres IP połączenia, aby je obsłużyć. Przekazywanie danych do Stanów Zjednoczonych zabezpieczają standardowe klauzule umowne UE w warunkach przetwarzania danych Convex.",
+        "Aby poprawiać pytania i listę akceptowanych odpowiedzi, aplikacja wysyła anonimowe, zagregowane statystyki odpowiedzi do naszej usługi prowadzonej przez Convex, Inc. w Stanach Zjednoczonych: dla każdego pytania liczbę podejść i odpowiedzi, odkryte karty oraz treść błędnych odpowiedzi w znormalizowanej postaci (małe litery, bez polskich znaków i interpunkcji). Liczymy tylko strzały z Twojego urządzenia: w Solo, w pytaniu dnia i w pojedynkach z botem; w pojedynkach online urządzenie gospodarza przekazuje strzały obu graczy. Statystyki nie zawierają identyfikatora gracza, Game Center, iCloud, urządzenia ani meczu, a usługa przechowuje tylko sumy dla pytania i dla każdej błędnej odpowiedzi wraz z czasem jej ostatniego wystąpienia. Po rundzie pojedynku i na wyniku pytania dnia możesz też ocenić pytanie łapką w górę lub w dół. Ocena jest zapamiętywana na Twoim urządzeniu, więc możesz ją zmienić lub cofnąć, a wysyłana jest tylko jej zmiana: usługa przechowuje wyłącznie łączną liczbę łapek w górę i w dół dla każdego pytania, bez identyfikatora gracza, Game Center, iCloud, urządzenia ani meczu. Odpowiedzi dłuższe niż 60 znaków lub zawierające ciąg co najmniej pięciu cyfr nigdy nie są wysyłane. Jak każda usługa online, Convex przetwarza adres IP połączenia, aby je obsłużyć. Przekazywanie danych do Stanów Zjednoczonych zabezpieczają standardowe klauzule umowne UE w warunkach przetwarzania danych Convex.",
       dailyTitle: "Pytanie dnia",
       daily:
         "Plansze na kolejne dni aplikacja pobiera z naszego serwera treści, tak jak paczki pytań; zapytanie nie zawiera danych gracza. Twoje wyniki, seria i ustawienia przypomnienia zostają na urządzeniu. Jeśli włączysz przypomnienie, aplikacja planuje lokalne powiadomienie na urządzeniu i nic do nas nie wysyła. Gdy jesteś zalogowany w Game Center, najdłuższa seria i tygodniowy wynik pytania dnia trafiają do rankingów Game Center. Jeśli masz nazwę rodziny zarezerwowaną przez iCloud, wynik zawiera też skróconą postać identyfikatora rodziny. Dzięki temu rankingi pokazują nazwę i awatar rodziny zamiast nazwy Game Center; w widoku znajomych widać też nazwę Game Center. Inni gracze widzą te wpisy.",
@@ -821,16 +842,23 @@ export const content = {
       tvCastDeviceUrl: "https://support.google.com/googlecast/answer/6076570?hl=pl",
       tvAnalytics:
         "Zgodnie z ustawieniami opisanymi w części „Analityka i diagnostyka” aplikacja może rejestrować w Firebase zdarzenia połączenia z telewizorem, rozpoczęcia i zakończenia meczu oraz wykorzystania darmowej gry. Jeśli korzystasz z Game Center, aplikacja może synchronizować z nim postęp osiągnięć za mecze na telewizorze.",
+      // Policy for app versions 1.6 and 1.7 at /familijna-gra-support/1.6/: the 1.8 text without question ratings.
+      policy16: {
+        updated: "Ostatnia aktualizacja: 24 listopada 2026 r.",
+        ...familyStats16Pl,
+      },
       // Policy for app version 1.5 at /familijna-gra-support/1.5/: the 1.6 text without playing on a TV.
       policy15: {
         updated: "Ostatnia aktualizacja: 20 listopada 2026 r.",
         tv: "",
+        ...familyStats16Pl,
       },
       // Policy for app version 1.3 at /familijna-gra-support/1.3/.
       policy13: {
         updated: "Ostatnia aktualizacja: 12 listopada 2026 r.",
         tv: "",
         ...familyGameData13Pl,
+        ...familyStats16Pl,
         daily:
           "Plansze na kolejne dni aplikacja pobiera z naszego serwera treści, tak jak paczki pytań; zapytanie nie zawiera danych gracza. Twoje wyniki, seria i ustawienia przypomnienia zostają na urządzeniu. Jeśli włączysz przypomnienie, aplikacja planuje lokalne powiadomienie na urządzeniu i nic do nas nie wysyła. Gdy jesteś zalogowany w Game Center, najdłuższa seria i tygodniowy wynik pytania dnia trafiają do rankingów Game Center, gdzie inni gracze widzą je z Twoją nazwą Game Center.",
       },

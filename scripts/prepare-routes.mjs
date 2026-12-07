@@ -40,6 +40,9 @@ const routes = [
   "familijna-gra-support/1.6",
   "en/familijna-gra-support/1.6",
   "pl/familijna-gra-support/1.6",
+  "familijna-gra-support/1.8",
+  "en/familijna-gra-support/1.8",
+  "pl/familijna-gra-support/1.8",
 ]
 
 for (const route of routes) {
