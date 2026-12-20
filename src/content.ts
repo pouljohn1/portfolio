@@ -12,6 +12,28 @@ const familyGameData13En = {
     "The Full Game purchase is handled by Apple through the App Store. We do not receive card details or a billing address. The app checks with the App Store whether the purchase is active and stores that information on the device.",
 }
 
+// Texts from policy 1.1 to 1.8, before the Android app (policy 1.10): iPhone-only subtitle and owner, and ads described only for hints.
+const familyBefore110En = {
+  subtitle: "Support and privacy policy for the iPhone app, published in Poland as Familijna Gra.",
+  ownerBeforeEmail:
+    "Family Showdown (Familijna Gra in Poland) is operated by Paweł Janeczek. For privacy questions, contact me at ",
+  appliesTo: "Applies to app version",
+  android: "",
+  ads:
+    "In Solo, one hint per day is free; you can choose to watch a rewarded ad for another hint. Full Game owners use hints without ads. Google AdMob starts when you request an ad-funded hint; Google’s consent service also runs at launch and when you open privacy choices. Google may process your IP address (to estimate general location), app- or developer-scoped device identifiers, information about ads shown and interactions with them, and diagnostic and performance data to show ads, measure them, and prevent fraud. The app does not request App Tracking Transparency permission and does not obtain an authorized advertising identifier (IDFA). Where required, Google’s form gathers a privacy choice before an ad request. The app requests an ad only when Google’s SDK permits it. A refusal may still allow limited ads, and does not itself earn a hint. A hint is granted only when the ad reports the reward was earned. No ad, early dismissal, or no reward means no extra hint. Where available, you can change your choice in Settings → Privacy choices. In US states covered by Google’s US state regulations message, Privacy choices opens the form where you can opt out of the sale or sharing of your personal information for advertising. We ask Google to limit ads to a parental-guidance content rating and apply category blocks; these filters cannot guarantee that every ad suits every audience. We do not share entered answers, family names, or player identifiers with Google AdMob.",
+}
+
+// Texts from policy 1.1 to 1.8, before the Android app (policy 1.10) (pl).
+const familyBefore110Pl = {
+  subtitle: "Wsparcie i polityka prywatności aplikacji na iPhone'a.",
+  ownerBeforeEmail:
+    "Za aplikację Familijna Gra odpowiada Paweł Janeczek. W sprawach prywatności skontaktujesz się ze mną pod adresem ",
+  appliesTo: "Dotyczy wersji aplikacji",
+  android: "",
+  ads:
+    "W Solo jedna podpowiedź dziennie jest darmowa; kolejną możesz otrzymać po dobrowolnym obejrzeniu reklamy nagradzanej. Po zakupie Pełnej gry podpowiedzi działają bez reklam. Google AdMob uruchamia się po wybraniu podpowiedzi za reklamę; usługa zgód Google działa też przy uruchomieniu aplikacji i otwarciu ustawień prywatności. Google może przetwarzać adres IP (do określenia przybliżonej lokalizacji), identyfikatory urządzenia przypisane do aplikacji lub dewelopera, informacje o wyświetlonych reklamach i interakcjach z nimi oraz dane diagnostyczne i wydajnościowe, aby wyświetlać reklamy, mierzyć ich skuteczność i zapobiegać nadużyciom. Aplikacja nie prosi o zgodę App Tracking Transparency i nie uzyskuje autoryzowanego identyfikatora reklamowego (IDFA). Gdy jest to wymagane, formularz Google zbiera wybór przed żądaniem reklamy. Aplikacja żąda reklamy tylko wtedy, gdy SDK Google na to pozwala. Odmowa może nadal pozwalać na ograniczone reklamy i sama nie przyznaje podpowiedzi. Podpowiedź przyznajemy wyłącznie po potwierdzeniu nagrody przez reklamę. Brak reklamy, wcześniejsze zamknięcie lub brak nagrody oznacza brak dodatkowej podpowiedzi. Tam, gdzie opcja jest dostępna, wybór zmienisz przez Ustawienia → Ustawienia prywatności. W stanach USA objętych komunikatem Google dotyczącym przepisów stanowych pozycja Ustawienia prywatności otwiera formularz, w którym możesz zrezygnować ze sprzedaży lub udostępniania swoich danych osobowych na potrzeby reklam. Prosimy Google o limit treści reklam do poziomu wymagającego wskazówek rodzicielskich i stosujemy blokady kategorii; filtry nie gwarantują dopasowania każdej reklamy do każdego odbiorcy. Nie przekazujemy Google AdMob wpisywanych odpowiedzi, nazw rodzin ani identyfikatorów graczy.",
+}
+
 // Answer statistics text from policy 1.3 to 1.6, before question ratings (app 1.8).
 const familyStats16En = {
   statsTitle: "Answer statistics",
@@ -355,14 +377,40 @@ export const content = {
     },
     family: {
       title: "Family Showdown",
-      subtitle: "Support and privacy policy for the iPhone app, published in Poland as Familijna Gra.",
+      subtitle:
+        "Support and privacy policy for the iPhone app (published in Poland as Familijna Gra) and the Android app (published in Poland as Co Ludzie Powiedzą?).",
       contactTitle: "Contact",
       contactBeforeEmail: "If you have a problem with the game or a question about your data, email ",
       privacyTitle: "Privacy Policy",
-      updated: "Last updated: December 7, 2026",
-      appliesTo: "Applies to app version",
+      updated: "Last updated: December 20, 2026",
+      appliesTo: "Applies to the Android app and to iPhone app version",
       ownerTitle: "Who is responsible for the app",
-      ownerBeforeEmail: "Family Showdown (Familijna Gra in Poland) is operated by Paweł Janeczek. For privacy questions, contact me at ",
+      ownerBeforeEmail:
+        "Family Showdown (in Poland: Familijna Gra on iPhone and Co Ludzie Powiedzą? on Android) is operated by Paweł Janeczek. For privacy questions, contact me at ",
+      androidTitle: "iPhone and Android apps",
+      android:
+        "This policy covers the iPhone app Familijna Gra (English edition: Family Showdown) and the Android app published on Google Play as Co Ludzie Powiedzą? (English edition: Family Showdown, package pl.paweljaneczek.familijnagra), both made by the same developer. Both apps share the same game and the same data rules, except where this policy says otherwise. Parts about Apple services (iCloud and CloudKit, Game Center, the App Store, AirPlay, App Tracking Transparency and Apple Location Services) apply only to the iPhone app; on Android, the Google services described in this section take their place.",
+      androidFeatures:
+        "The Android app currently offers Solo. It has no Duels (online or against the bot), Daily Question, question ratings, playing on a TV or “Someone's waiting” banner, so the sections about them and about the online ranking and match history apply only to the iPhone app. Your family name and avatar are stored only on your Android device: the app does not use iCloud, does not reserve the name in a public database and does not show it to other players. Solo campaign progress, hints, unlocked avatars, settings and Full Game ownership are also stored on the device.",
+      androidPlayGames:
+        "Google Play Games Services is used for sign-in and achievements. If you use a Play Games profile, Google signs you in and the app receives your Play Games player ID and gamer name; the name is shown in the app's settings. Achievements are reported to Play Games and assigned to your Play Games profile. To keep achievement progress with the right profile, the app stores the player ID on your device; it is not sent to us. Who can see your Play Games profile and achievements depends on your Play Games settings. Solo works without signing in.",
+      androidPurchases:
+        "The Full Game is a one-time purchase handled by Google through Google Play Billing. We do not receive card details or a billing address. The app checks with Google Play whether the purchase is active, confirms it with Google Play and stores that information on the device; it does not read the original purchase date. Google Play may also show its own review prompt in the app; we do not learn whether it was shown or what you wrote.",
+      androidAds:
+        "Rewarded ads work as described in “Ads”, through Google AdMob for Android with the same Google consent form (Settings → Privacy choices) and the same parental-guidance content limit. Instead of Apple's advertising identifier, Google may use the Android advertising ID according to your privacy choices. You can reset or delete it in Android settings (Privacy → Ads, or Google → Ads on some devices).",
+      androidAnalytics:
+        "Firebase Analytics and Crashlytics work as described in “Analytics and diagnostics”: Analytics starts disabled, every Google consent type is denied by default, and Analytics is enabled only when Google's consent signal allows it. On Android, Firebase Analytics does not collect the advertising ID or the Android ID; it uses an app instance identifier. Google Analytics may record Google Play purchase events with the product identifier and price instead of App Store ones. We do not send entered answers, family names, player identifiers or card details to Firebase.",
+      androidStats:
+        "Answer statistics go to the same Convex service under the rules in “Answer statistics and question ratings”, but only for guesses in Solo (challenges and Finals). They contain no Play Games, Google account, device or match identifier. Like the iPhone app, the Android app downloads question and Solo campaign updates from our content server on Cloudflare; these requests contain no player data, and Cloudflare handles the connection's IP address to deliver them.",
+      androidStorage:
+        "You can remove the Android app's data by uninstalling the app or clearing its storage in Android settings. If Android backup is on, Android may include the app's local data (such as the family name, avatar, Solo progress and settings) in your device backup in your Google account; you manage it in Android backup settings. Google manages your Google account and Play Games data in its own settings, where you can also delete this game's Play Games data.",
+      androidLinksBefore: "Read more in the ",
+      androidGoogleLink: "Google Privacy Policy",
+      androidPlayGamesLink: "Play Games profile privacy settings",
+      androidPlayGamesUrl: "https://support.google.com/googleplay/answer/3129346?hl=en",
+      androidFirebaseLink: "Firebase privacy documentation",
+      androidAdsLink: "Google's policy on how it uses data from apps that use its services",
+      androidLinksAnd: " and ",
       gameDataTitle: "Data needed for the game",
       gameDataOne:
         "Your family name and family avatar are stored locally on your device. The avatar is an illustration, an emoji or initials on a colored background, chosen from a fixed list in the app; the app does not use photos. If you use iCloud, the app saves your profile in CloudKit and reserves the name in a public database so another family cannot choose it. The reservation stores the name, the avatar and a family ID: a one-way hash of your iCloud account identifier in this app, which stays the same when you change the name. The name and avatar may be visible to other players. Apple's Game Center is used to sign in a player, find an opponent, and exchange data during a match; during a match, the opponent's app also receives your family name, avatar and family ID.",
@@ -377,7 +425,7 @@ export const content = {
       googleLink: "Google's documentation",
       adsTitle: "Ads",
       ads:
-        "In Solo, one hint per day is free; you can choose to watch a rewarded ad for another hint. Full Game owners use hints without ads. Google AdMob starts when you request an ad-funded hint; Google’s consent service also runs at launch and when you open privacy choices. Google may process your IP address (to estimate general location), app- or developer-scoped device identifiers, information about ads shown and interactions with them, and diagnostic and performance data to show ads, measure them, and prevent fraud. The app does not request App Tracking Transparency permission and does not obtain an authorized advertising identifier (IDFA). Where required, Google’s form gathers a privacy choice before an ad request. The app requests an ad only when Google’s SDK permits it. A refusal may still allow limited ads, and does not itself earn a hint. A hint is granted only when the ad reports the reward was earned. No ad, early dismissal, or no reward means no extra hint. Where available, you can change your choice in Settings → Privacy choices. In US states covered by Google’s US state regulations message, Privacy choices opens the form where you can opt out of the sale or sharing of your personal information for advertising. We ask Google to limit ads to a parental-guidance content rating and apply category blocks; these filters cannot guarantee that every ad suits every audience. We do not share entered answers, family names, or player identifiers with Google AdMob.",
+        "In Solo, one hint per day is free; you can choose to watch a rewarded ad for another hint, to open the next chapter, or to skip a lost minigame or fans' run. Full Game owners use these without ads. Google AdMob starts when you request a rewarded ad; Google’s consent service also runs at launch and when you open privacy choices. Google may process your IP address (to estimate general location), app- or developer-scoped device identifiers, information about ads shown and interactions with them, and diagnostic and performance data to show ads, measure them, and prevent fraud. The app does not request App Tracking Transparency permission and does not obtain an authorized advertising identifier (IDFA). Where required, Google’s form gathers a privacy choice before an ad request. The app requests an ad only when Google’s SDK permits it. A refusal may still allow limited ads, and does not itself earn a reward. A hint or other reward is granted only when the ad reports the reward was earned. No ad, early dismissal, or no reward means no reward. Where available, you can change your choice in Settings → Privacy choices. In US states covered by Google’s US state regulations message, Privacy choices opens the form where you can opt out of the sale or sharing of your personal information for advertising. We ask Google to limit ads to a parental-guidance content rating and apply category blocks; these filters cannot guarantee that every ad suits every audience. We do not share entered answers, family names, or player identifiers with Google AdMob.",
       adsBeforeLink: "Read more about how Google uses data in ",
       adsLink: "Google's policy",
       purchasesTitle: "In-app purchases",
@@ -408,19 +456,27 @@ export const content = {
       tvCastDeviceUrl: "https://support.google.com/googlecast/answer/6076570?hl=en",
       tvAnalytics:
         "Subject to the settings described in “Analytics and diagnostics”, the app may record TV connection, match start and finish, and free match usage events in Firebase. If you use Game Center, the app may sync achievement progress for TV matches with Game Center.",
+      // Policy for app versions 1.8 and 1.9 at /familijna-gra-support/1.8/: the 1.10 text without the Android app.
+      policy18: {
+        ...familyBefore110En,
+        updated: "Last updated: December 7, 2026",
+      },
       // Policy for app versions 1.6 and 1.7 at /familijna-gra-support/1.6/: the 1.8 text without question ratings.
       policy16: {
+        ...familyBefore110En,
         updated: "Last updated: November 24, 2026",
         ...familyStats16En,
       },
       // Policy for app version 1.5 at /familijna-gra-support/1.5/: the 1.6 text without playing on a TV.
       policy15: {
+        ...familyBefore110En,
         updated: "Last updated: November 20, 2026",
         tv: "",
         ...familyStats16En,
       },
       // Policy for app version 1.3 at /familijna-gra-support/1.3/.
       policy13: {
+        ...familyBefore110En,
         updated: "Last updated: November 12, 2026",
         tv: "",
         ...familyGameData13En,
@@ -430,6 +486,7 @@ export const content = {
       },
       // Policy for app version 1.2 at /familijna-gra-support/1.2/.
       policy12: {
+        ...familyBefore110En,
         ...familyGameData13En,
         updated: "Last updated: November 9, 2026",
         stats: "",
@@ -438,6 +495,7 @@ export const content = {
       },
       // Policy for app versions 1.1 and 1.1.1 at /familijna-gra-support/1.1/.
       policy11: {
+        ...familyBefore110En,
         ...familyGameData13En,
         updated: "Last updated: November 1, 2026",
         live: "",
@@ -447,6 +505,7 @@ export const content = {
       },
       // Policy shown at the unversioned URL linked from App Store version 1.0. Empty sections are hidden.
       policy10: {
+        ...familyBefore110En,
         ...familyGameData13En,
         title: "Familijna Gra",
         subtitle: "Support and privacy policy for the iPhone app.",
@@ -788,15 +847,39 @@ export const content = {
     },
     family: {
       title: "Familijna Gra",
-      subtitle: "Wsparcie i polityka prywatności aplikacji na iPhone'a.",
+      subtitle: "Wsparcie i polityka prywatności aplikacji na iPhone'a oraz aplikacji na Androida „Co Ludzie Powiedzą?”.",
       contactTitle: "Kontakt",
       contactBeforeEmail: "Jeśli masz problem z grą lub pytanie dotyczące danych, napisz na ",
       privacyTitle: "Polityka prywatności",
-      updated: "Ostatnia aktualizacja: 7 grudnia 2026 r.",
-      appliesTo: "Dotyczy wersji aplikacji",
+      updated: "Ostatnia aktualizacja: 20 grudnia 2026 r.",
+      appliesTo: "Dotyczy aplikacji na Androida i wersji aplikacji na iPhone'a",
       ownerTitle: "Kto odpowiada za aplikację",
       ownerBeforeEmail:
-        "Za aplikację Familijna Gra odpowiada Paweł Janeczek. W sprawach prywatności skontaktujesz się ze mną pod adresem ",
+        "Za aplikację Familijna Gra na iPhone'a i aplikację „Co Ludzie Powiedzą?” na Androida odpowiada Paweł Janeczek. W sprawach prywatności skontaktujesz się ze mną pod adresem ",
+      androidTitle: "Aplikacje na iPhone'a i Androida",
+      android:
+        "Ta polityka obejmuje aplikację na iPhone'a Familijna Gra (wersja angielska: Family Showdown) oraz aplikację na Androida opublikowaną w Google Play jako „Co Ludzie Powiedzą?” (wersja angielska: Family Showdown, pakiet pl.paweljaneczek.familijnagra). Obie aplikacje tworzy ten sam deweloper. Obie mają tę samą grę i te same zasady dotyczące danych, chyba że ta polityka mówi inaczej. Fragmenty o usługach Apple (iCloud i CloudKit, Game Center, App Store, AirPlay, App Tracking Transparency i usługi lokalizacji Apple) dotyczą tylko aplikacji na iPhone'a; na Androidzie zastępują je usługi Google opisane w tej części.",
+      androidFeatures:
+        "Aplikacja na Androida oferuje obecnie tryb Solo. Nie ma pojedynków (online ani z botem), pytania dnia, oceny pytań, gry na telewizorze ani banera „Ktoś szuka rywala”, więc części o nich oraz o rankingu online i historii meczów dotyczą tylko aplikacji na iPhone'a. Nazwa i awatar rodziny są zapisywane wyłącznie na urządzeniu z Androidem: aplikacja nie korzysta z iCloud, nie rezerwuje nazwy w publicznej bazie i nie pokazuje jej innym graczom. Postęp kampanii Solo, podpowiedzi, odblokowane awatary, ustawienia i informacja o zakupie Pełnej gry także są zapisywane na urządzeniu.",
+      androidPlayGames:
+        "Usługi gier Google Play (Play Games Services) służą do logowania i osiągnięć. Jeśli korzystasz z profilu Play Games, Google loguje Cię, a aplikacja otrzymuje identyfikator gracza Play Games i nazwę gracza; nazwa jest widoczna w ustawieniach aplikacji. Osiągnięcia są przesyłane do Play Games i przypisane do Twojego profilu Play Games. Aby przypisać postęp osiągnięć do właściwego profilu, aplikacja zapisuje identyfikator gracza na urządzeniu; nie trafia on do nas. To, kto widzi Twój profil i osiągnięcia Play Games, zależy od ustawień Play Games. Solo działa bez logowania.",
+      androidPurchases:
+        "Pełna gra to jednorazowy zakup obsługiwany przez Google w ramach Google Play Billing. Nie otrzymujemy danych karty ani adresu rozliczeniowego. Aplikacja sprawdza w Google Play, czy zakup jest aktywny, potwierdza go w Google Play i zapisuje tę informację na urządzeniu; nie odczytuje daty pierwotnego zakupu. Google Play może też wyświetlić w aplikacji własną prośbę o ocenę; nie wiemy, czy się pojawiła ani co w niej napisano.",
+      androidAds:
+        "Reklamy nagradzane działają tak, jak opisuje część „Reklamy”, przez Google AdMob na Androida, z tym samym formularzem zgód Google (Ustawienia → Ustawienia prywatności) i tym samym limitem treści do poziomu wymagającego wskazówek rodzicielskich. Zamiast identyfikatora reklamowego Apple Google może używać identyfikatora reklamowego Androida zgodnie z Twoimi wyborami prywatności. Możesz go zresetować lub usunąć w ustawieniach Androida (Prywatność → Reklamy albo na niektórych urządzeniach Google → Reklamy).",
+      androidAnalytics:
+        "Firebase Analytics i Crashlytics działają tak, jak opisuje część „Analityka i diagnostyka”: Analytics jest początkowo wyłączone, wszystkie rodzaje zgód Google są domyślnie odrzucone, a Analytics włącza się tylko wtedy, gdy pozwala na to sygnał zgody Google. Na Androidzie Firebase Analytics nie zbiera identyfikatora reklamowego ani identyfikatora Android ID; korzysta z identyfikatora instancji aplikacji. Google Analytics może rejestrować zdarzenia zakupów Google Play z identyfikatorem produktu i ceną zamiast zdarzeń App Store. Do Firebase nie wysyłamy wpisywanych odpowiedzi, nazw rodzin, identyfikatorów graczy ani danych karty.",
+      androidStats:
+        "Statystyki odpowiedzi trafiają do tej samej usługi Convex na zasadach z części „Statystyki odpowiedzi i ocena pytań”, ale tylko dla strzałów w Solo (wyzwania i finały). Nie zawierają identyfikatora Play Games, konta Google, urządzenia ani meczu. Podobnie jak aplikacja na iPhone'a, aplikacja na Androida pobiera aktualizacje pytań i kampanii Solo z naszego serwera treści w Cloudflare; zapytania nie zawierają danych gracza, a Cloudflare przetwarza adres IP połączenia, aby je obsłużyć.",
+      androidStorage:
+        "Dane aplikacji na Androida usuniesz, odinstalowując aplikację albo czyszcząc jej pamięć w ustawieniach Androida. Jeśli kopia zapasowa Androida jest włączona, system może dołączyć lokalne dane aplikacji (np. nazwę rodziny, awatar, postęp Solo i ustawienia) do kopii zapasowej urządzenia na Twoim koncie Google; zarządzasz nią w ustawieniach kopii zapasowej Androida. Konto Google i dane Play Games są zarządzane przez Google w jego ustawieniach, gdzie możesz też usunąć dane Play Games tej gry.",
+      androidLinksBefore: "Więcej znajdziesz w dokumentach: ",
+      androidGoogleLink: "Polityka prywatności Google",
+      androidPlayGamesLink: "Ustawienia prywatności profilu Play Games",
+      androidPlayGamesUrl: "https://support.google.com/googleplay/answer/3129346?hl=pl",
+      androidFirebaseLink: "Prywatność w Firebase",
+      androidAdsLink: "Jak Google wykorzystuje dane z aplikacji korzystających z jego usług",
+      androidLinksAnd: " i ",
       gameDataTitle: "Dane potrzebne do gry",
       gameDataOne:
         "Nazwa i awatar rodziny są zapisywane lokalnie na urządzeniu. Awatar to ilustracja, emoji albo inicjały na kolorowym tle, wybierane z zamkniętej listy w aplikacji; aplikacja nie korzysta ze zdjęć. Jeśli korzystasz z iCloud, aplikacja zapisuje profil w CloudKit i rezerwuje nazwę w publicznej bazie, aby nie mogła jej wybrać inna rodzina. Rezerwacja zawiera nazwę, awatar i identyfikator rodziny: jednokierunkowy skrót identyfikatora Twojego konta iCloud w tej aplikacji, który nie zmienia się przy zmianie nazwy. Nazwa i awatar mogą być widoczne innym graczom. Game Center firmy Apple służy do logowania gracza, wyszukiwania przeciwnika i przesyłania danych trwającego meczu; podczas meczu aplikacja rywala otrzymuje też nazwę, awatar i identyfikator Twojej rodziny.",
@@ -811,7 +894,7 @@ export const content = {
       googleLink: "dokumentacji Google",
       adsTitle: "Reklamy",
       ads:
-        "W Solo jedna podpowiedź dziennie jest darmowa; kolejną możesz otrzymać po dobrowolnym obejrzeniu reklamy nagradzanej. Po zakupie Pełnej gry podpowiedzi działają bez reklam. Google AdMob uruchamia się po wybraniu podpowiedzi za reklamę; usługa zgód Google działa też przy uruchomieniu aplikacji i otwarciu ustawień prywatności. Google może przetwarzać adres IP (do określenia przybliżonej lokalizacji), identyfikatory urządzenia przypisane do aplikacji lub dewelopera, informacje o wyświetlonych reklamach i interakcjach z nimi oraz dane diagnostyczne i wydajnościowe, aby wyświetlać reklamy, mierzyć ich skuteczność i zapobiegać nadużyciom. Aplikacja nie prosi o zgodę App Tracking Transparency i nie uzyskuje autoryzowanego identyfikatora reklamowego (IDFA). Gdy jest to wymagane, formularz Google zbiera wybór przed żądaniem reklamy. Aplikacja żąda reklamy tylko wtedy, gdy SDK Google na to pozwala. Odmowa może nadal pozwalać na ograniczone reklamy i sama nie przyznaje podpowiedzi. Podpowiedź przyznajemy wyłącznie po potwierdzeniu nagrody przez reklamę. Brak reklamy, wcześniejsze zamknięcie lub brak nagrody oznacza brak dodatkowej podpowiedzi. Tam, gdzie opcja jest dostępna, wybór zmienisz przez Ustawienia → Ustawienia prywatności. W stanach USA objętych komunikatem Google dotyczącym przepisów stanowych pozycja Ustawienia prywatności otwiera formularz, w którym możesz zrezygnować ze sprzedaży lub udostępniania swoich danych osobowych na potrzeby reklam. Prosimy Google o limit treści reklam do poziomu wymagającego wskazówek rodzicielskich i stosujemy blokady kategorii; filtry nie gwarantują dopasowania każdej reklamy do każdego odbiorcy. Nie przekazujemy Google AdMob wpisywanych odpowiedzi, nazw rodzin ani identyfikatorów graczy.",
+        "W Solo jedna podpowiedź dziennie jest darmowa; po dobrowolnym obejrzeniu reklamy nagradzanej możesz otrzymać kolejną podpowiedź, otworzyć następny rozdział albo pominąć przegraną minigrę lub bieg kibiców. Po zakupie Pełnej gry działa to bez reklam. Google AdMob uruchamia się po wybraniu reklamy nagradzanej; usługa zgód Google działa też przy uruchomieniu aplikacji i otwarciu ustawień prywatności. Google może przetwarzać adres IP (do określenia przybliżonej lokalizacji), identyfikatory urządzenia przypisane do aplikacji lub dewelopera, informacje o wyświetlonych reklamach i interakcjach z nimi oraz dane diagnostyczne i wydajnościowe, aby wyświetlać reklamy, mierzyć ich skuteczność i zapobiegać nadużyciom. Aplikacja nie prosi o zgodę App Tracking Transparency i nie uzyskuje autoryzowanego identyfikatora reklamowego (IDFA). Gdy jest to wymagane, formularz Google zbiera wybór przed żądaniem reklamy. Aplikacja żąda reklamy tylko wtedy, gdy SDK Google na to pozwala. Odmowa może nadal pozwalać na ograniczone reklamy i sama nie przyznaje nagrody. Podpowiedź lub inną nagrodę przyznajemy wyłącznie po potwierdzeniu nagrody przez reklamę. Brak reklamy, wcześniejsze zamknięcie lub brak nagrody oznacza brak nagrody. Tam, gdzie opcja jest dostępna, wybór zmienisz przez Ustawienia → Ustawienia prywatności. W stanach USA objętych komunikatem Google dotyczącym przepisów stanowych pozycja Ustawienia prywatności otwiera formularz, w którym możesz zrezygnować ze sprzedaży lub udostępniania swoich danych osobowych na potrzeby reklam. Prosimy Google o limit treści reklam do poziomu wymagającego wskazówek rodzicielskich i stosujemy blokady kategorii; filtry nie gwarantują dopasowania każdej reklamy do każdego odbiorcy. Nie przekazujemy Google AdMob wpisywanych odpowiedzi, nazw rodzin ani identyfikatorów graczy.",
       adsBeforeLink: "Więcej o wykorzystaniu danych przez Google znajdziesz w ",
       adsLink: "zasadach Google",
       purchasesTitle: "Zakupy w aplikacji",
@@ -842,19 +925,27 @@ export const content = {
       tvCastDeviceUrl: "https://support.google.com/googlecast/answer/6076570?hl=pl",
       tvAnalytics:
         "Zgodnie z ustawieniami opisanymi w części „Analityka i diagnostyka” aplikacja może rejestrować w Firebase zdarzenia połączenia z telewizorem, rozpoczęcia i zakończenia meczu oraz wykorzystania darmowej gry. Jeśli korzystasz z Game Center, aplikacja może synchronizować z nim postęp osiągnięć za mecze na telewizorze.",
+      // Policy for app versions 1.8 and 1.9 at /familijna-gra-support/1.8/: the 1.10 text without the Android app.
+      policy18: {
+        ...familyBefore110Pl,
+        updated: "Ostatnia aktualizacja: 7 grudnia 2026 r.",
+      },
       // Policy for app versions 1.6 and 1.7 at /familijna-gra-support/1.6/: the 1.8 text without question ratings.
       policy16: {
+        ...familyBefore110Pl,
         updated: "Ostatnia aktualizacja: 24 listopada 2026 r.",
         ...familyStats16Pl,
       },
       // Policy for app version 1.5 at /familijna-gra-support/1.5/: the 1.6 text without playing on a TV.
       policy15: {
+        ...familyBefore110Pl,
         updated: "Ostatnia aktualizacja: 20 listopada 2026 r.",
         tv: "",
         ...familyStats16Pl,
       },
       // Policy for app version 1.3 at /familijna-gra-support/1.3/.
       policy13: {
+        ...familyBefore110Pl,
         updated: "Ostatnia aktualizacja: 12 listopada 2026 r.",
         tv: "",
         ...familyGameData13Pl,
@@ -864,6 +955,7 @@ export const content = {
       },
       // Policy for app version 1.2 at /familijna-gra-support/1.2/.
       policy12: {
+        ...familyBefore110Pl,
         ...familyGameData13Pl,
         updated: "Ostatnia aktualizacja: 9 listopada 2026 r.",
         stats: "",
@@ -872,6 +964,7 @@ export const content = {
       },
       // Policy for app versions 1.1 and 1.1.1 at /familijna-gra-support/1.1/.
       policy11: {
+        ...familyBefore110Pl,
         ...familyGameData13Pl,
         updated: "Ostatnia aktualizacja: 1 listopada 2026 r.",
         live: "",
@@ -881,6 +974,7 @@ export const content = {
       },
       // Policy shown at the unversioned URL linked from App Store version 1.0. Empty sections are hidden.
       policy10: {
+        ...familyBefore110Pl,
         ...familyGameData13Pl,
         updated: "Ostatnia aktualizacja: 28 września 2026 r.",
         gameDataThree: "",

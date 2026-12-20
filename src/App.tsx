@@ -28,7 +28,8 @@ function currentPage(pathname: string): Page {
 // 1.5 adds the family avatar, the public family ID and the family link on the Daily Question leaderboards;
 // 1.6 adds playing on a TV (Google Cast and AirPlay).
 // 1.8 adds rating questions with a thumb up or down (anonymous totals in Convex).
-const familyPolicyVersions = ["1.1", "1.2", "1.3", "1.5", "1.6", "1.8"] as const
+// 1.10 also covers the Android app (Google Play Games, Play Billing, AdMob and Firebase on Android).
+const familyPolicyVersions = ["1.1", "1.2", "1.3", "1.5", "1.6", "1.8", "1.10"] as const
 type FamilyPolicyVersion = "1.0" | (typeof familyPolicyVersions)[number]
 
 function familyPolicyVersion(pathname: string): FamilyPolicyVersion {
@@ -409,7 +410,7 @@ function LighterSupportPage({ locale }: { locale: Locale }) {
 
 function FamilySupportPage({ locale, version }: { locale: Locale; version: FamilyPolicyVersion }) {
   const family = content[locale].family
-  const overrides = version === "1.0" ? family.policy10 : version === "1.1" ? family.policy11 : version === "1.2" ? family.policy12 : version === "1.3" ? family.policy13 : version === "1.5" ? family.policy15 : version === "1.6" ? family.policy16 : {}
+  const overrides = version === "1.0" ? family.policy10 : version === "1.1" ? family.policy11 : version === "1.2" ? family.policy12 : version === "1.3" ? family.policy13 : version === "1.5" ? family.policy15 : version === "1.6" ? family.policy16 : version === "1.8" ? family.policy18 : {}
   const t = { ...family, ...overrides }
   return (
     <SupportLayout locale={locale}>
@@ -429,6 +430,27 @@ function FamilySupportPage({ locale, version }: { locale: Locale; version: Famil
             <h3 className="mb-3 text-lg font-light text-foreground">{t.ownerTitle}</h3>
             <p>{t.ownerBeforeEmail}<MailLink />.</p>
           </div>
+          {t.android && (
+            <div>
+              <h3 className="mb-3 text-lg font-light text-foreground">{t.androidTitle}</h3>
+              <p>{t.android}</p>
+              <p className="mt-3">{t.androidFeatures}</p>
+              <p className="mt-3">{t.androidPlayGames}</p>
+              <p className="mt-3">{t.androidPurchases}</p>
+              <p className="mt-3">{t.androidAds}</p>
+              <p className="mt-3">{t.androidAnalytics}</p>
+              <p className="mt-3">{t.androidStats}</p>
+              <p className="mt-3">{t.androidStorage}</p>
+              <p className="mt-3">
+                {t.androidLinksBefore}
+                <ExternalTextLink href={t.tvGoogleUrl}>{t.androidGoogleLink}</ExternalTextLink>,{" "}
+                <ExternalTextLink href={t.androidPlayGamesUrl}>{t.androidPlayGamesLink}</ExternalTextLink>,{" "}
+                <GooglePrivacyLink>{t.androidFirebaseLink}</GooglePrivacyLink>
+                {t.androidLinksAnd}
+                <GoogleAdsPrivacyLink>{t.androidAdsLink}</GoogleAdsPrivacyLink>.
+              </p>
+            </div>
+          )}
           <div>
             <h3 className="mb-3 text-lg font-light text-foreground">{t.gameDataTitle}</h3>
             <p>{t.gameDataOne}</p>
