@@ -435,6 +435,7 @@ function FamilySupportPage({ locale, version }: { locale: Locale; version: Famil
               <h3 className="mb-3 text-lg font-light text-foreground">{t.androidTitle}</h3>
               <p>{t.android}</p>
               <p className="mt-3">{t.androidFeatures}</p>
+              {t.androidDuels ? <p className="mt-3">{t.androidDuels}</p> : null}
               <p className="mt-3">{t.androidPlayGames}</p>
               <p className="mt-3">{t.androidPurchases}</p>
               <p className="mt-3">{t.androidAds}</p>
