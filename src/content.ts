@@ -14,6 +14,7 @@ const familyGameData13En = {
 
 // Texts from policy 1.1 to 1.8, before the Android app and the duel server (policy 1.10): iPhone-only subtitle and owner, Game Center and CloudKit duels, and ads described only for hints.
 const familyBefore110En = {
+  deleteTitle: "",
   gameDataOne:
     "Your family name and family avatar are stored locally on your device. The avatar is an illustration, an emoji or initials on a colored background, chosen from a fixed list in the app; the app does not use photos. If you use iCloud, the app saves your profile in CloudKit and reserves the name in a public database so another family cannot choose it. The reservation stores the name, the avatar and a family ID: a one-way hash of your iCloud account identifier in this app, which stays the same when you change the name. The name and avatar may be visible to other players. Apple's Game Center is used to sign in a player, find an opponent, and exchange data during a match; during a match, the opponent's app also receives your family name, avatar and family ID.",
   gameDataTwo:
@@ -37,6 +38,7 @@ const familyBefore110En = {
 
 // Texts from policy 1.1 to 1.8, before the Android app (policy 1.10) (pl).
 const familyBefore110Pl = {
+  deleteTitle: "",
   gameDataOne:
     "Nazwa i awatar rodziny są zapisywane lokalnie na urządzeniu. Awatar to ilustracja, emoji albo inicjały na kolorowym tle, wybierane z zamkniętej listy w aplikacji; aplikacja nie korzysta ze zdjęć. Jeśli korzystasz z iCloud, aplikacja zapisuje profil w CloudKit i rezerwuje nazwę w publicznej bazie, aby nie mogła jej wybrać inna rodzina. Rezerwacja zawiera nazwę, awatar i identyfikator rodziny: jednokierunkowy skrót identyfikatora Twojego konta iCloud w tej aplikacji, który nie zmienia się przy zmianie nazwy. Nazwa i awatar mogą być widoczne innym graczom. Game Center firmy Apple służy do logowania gracza, wyszukiwania przeciwnika i przesyłania danych trwającego meczu; podczas meczu aplikacja rywala otrzymuje też nazwę, awatar i identyfikator Twojej rodziny.",
   gameDataTwo:
@@ -405,6 +407,18 @@ export const content = {
         "Support and privacy policy for the iPhone app (published in Poland as Familijna Gra) and the Android app (published in Poland as Co Ludzie Powiedzą?).",
       contactTitle: "Contact",
       contactBeforeEmail: "If you have a problem with the game or a question about your data, email ",
+      deleteTitle: "Delete your data",
+      deleteIntro: "How to delete your data in Family Showdown: “Co Ludzie Powiedzą?” on Google Play and Familijna Gra on iPhone, both by Paweł Janeczek. You can delete your whole online profile, or only part of your data, such as your match history.",
+      deleteStepEmailBefore: "Email ",
+      deleteStepEmailAfter: " with the subject “Delete my data”.",
+      deleteSteps: [
+        "Write your family name, whether you play on Android or iPhone, and the language you play in. Say whether you want everything deleted or only part of your data.",
+        "We may ask for a screenshot of the app's settings with your family name, to confirm the profile is yours.",
+        "We delete the data within 30 days and confirm by email.",
+      ],
+      deleteRemoved: "What we delete: your online profile (family name, avatar and family ID), the hashed Play Games or Game Center identifier, your ranking points and number of matches, and your family name and avatar in saved duel results. On iPhone we also remove your name reservation and ranking record from the app's public iCloud database.",
+      deleteKept: "What we keep: results of matches already played stay in your opponents' match history so their ranking stays correct, without your family name and avatar. Anonymous answer statistics and question ratings cannot be linked to you and are kept. Analytics, crash and ad data are kept by Google under its own retention rules and are not linked to your family name. Copies in our providers' backups disappear when those backups expire.",
+      deleteDevice: "Data on your device (Solo progress, settings, family name) is deleted when you uninstall the app or clear its storage. Your Google Play Games and Game Center accounts are managed by Google and Apple in their own settings.",
       privacyTitle: "Privacy Policy",
       updated: "Last updated: December 21, 2026",
       appliesTo: "Applies to the Android app and to iPhone app version",
@@ -876,6 +890,18 @@ export const content = {
       subtitle: "Wsparcie i polityka prywatności aplikacji na iPhone'a oraz aplikacji na Androida „Co Ludzie Powiedzą?”.",
       contactTitle: "Kontakt",
       contactBeforeEmail: "Jeśli masz problem z grą lub pytanie dotyczące danych, napisz na ",
+      deleteTitle: "Usuwanie danych",
+      deleteIntro: "Jak usunąć swoje dane w grze „Co Ludzie Powiedzą?” z Google Play i Familijna Gra na iPhone'a (Paweł Janeczek). Możesz usunąć cały profil online albo tylko część danych, na przykład historię meczów.",
+      deleteStepEmailBefore: "Napisz na ",
+      deleteStepEmailAfter: " z tematem „Usuń moje dane”.",
+      deleteSteps: [
+        "Podaj nazwę rodziny, czy grasz na Androidzie czy na iPhonie, i język gry. Napisz, czy usunąć wszystko, czy tylko część danych.",
+        "Możemy poprosić o zrzut ekranu ustawień aplikacji z nazwą rodziny, aby potwierdzić, że profil należy do Ciebie.",
+        "Usuwamy dane w ciągu 30 dni i potwierdzamy to e-mailem.",
+      ],
+      deleteRemoved: "Co usuwamy: profil online (nazwę, awatar i identyfikator rodziny), skrót identyfikatora Play Games albo Game Center, punkty rankingu i liczbę meczów oraz nazwę i awatar rodziny w zapisanych wynikach pojedynków. Na iPhonie usuwamy też rezerwację nazwy i rekord rankingu z publicznej bazy iCloud aplikacji.",
+      deleteKept: "Co zostaje: wyniki rozegranych meczów zostają w historii meczów rywali, aby ich ranking był poprawny, ale bez nazwy i awatara Twojej rodziny. Anonimowe statystyki odpowiedzi i oceny pytań nie dają się z Tobą powiązać i zostają. Dane analityczne, o awariach i reklamowe przechowuje Google według własnych zasad i nie są powiązane z nazwą rodziny. Kopie w kopiach zapasowych naszych dostawców znikają, gdy te kopie wygasną.",
+      deleteDevice: "Dane na urządzeniu (postęp Solo, ustawienia, nazwa rodziny) usuniesz, odinstalowując aplikację albo czyszcząc jej pamięć. Kontami Google Play Games i Game Center zarządzają Google i Apple w swoich ustawieniach.",
       privacyTitle: "Polityka prywatności",
       updated: "Ostatnia aktualizacja: 21 grudnia 2026 r.",
       appliesTo: "Dotyczy aplikacji na Androida i wersji aplikacji na iPhone'a",

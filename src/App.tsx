@@ -422,6 +422,19 @@ function FamilySupportPage({ locale, version }: { locale: Locale; version: Famil
         <h2 className="mb-4 text-xl font-light text-foreground">{t.contactTitle}</h2>
         <p>{t.contactBeforeEmail}<MailLink />.</p>
       </section>
+      {t.deleteTitle && (
+        <section id="delete" className="scroll-mt-8">
+          <h2 className="mb-4 text-xl font-light text-foreground">{t.deleteTitle}</h2>
+          <p>{t.deleteIntro}</p>
+          <ol className="mt-4 list-outside list-decimal space-y-2 pl-5">
+            <li>{t.deleteStepEmailBefore}<MailLink />{t.deleteStepEmailAfter}</li>
+            {t.deleteSteps.map((step) => <li key={step}>{step}</li>)}
+          </ol>
+          <p className="mt-4">{t.deleteRemoved}</p>
+          <p className="mt-3">{t.deleteKept}</p>
+          <p className="mt-3">{t.deleteDevice}</p>
+        </section>
+      )}
       <section id="policy" className="scroll-mt-8">
         <h2 className="mb-2 text-2xl font-light text-foreground">{t.privacyTitle}</h2>
         <p className="mb-8 text-sm text-muted-foreground">{t.updated} · {t.appliesTo} {version}</p>
