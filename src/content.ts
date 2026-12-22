@@ -840,7 +840,7 @@ export const content = {
         ["Czego nie zbieramy", "Imienia, adresu e-mail, konta, dokładnej lokalizacji, identyfikatora reklamowego ani danych z czujników. W aplikacji nie ma reklam i nie śledzimy Cię między aplikacjami ani stronami."],
         ["Po co", "Wyłącznie po to, żeby sprawdzić, czy łatwo odkryć działanie aplikacji, i ją ulepszać. Podstawą jest nasz prawnie uzasadniony interes, czyli ulepszanie aplikacji. Danych nie sprzedajemy."],
         ["Kto jeszcze je otrzymuje", "Google, które przetwarza dane dla nas jako dostawca Firebase, na serwerach, które mogą być poza Twoim krajem, i które jest zobowiązane do ich ochrony w warunkach przetwarzania danych. Nikt poza tym."],
-        ["Jak to wyłączyć", "Otwórz Ustawienia, potem Aplikacje, Beer Simulator i wyłącz „Udostępniaj statystyki użycia”. Po powrocie do aplikacji przestanie ona wysyłać statystyki i usunie z telefonu identyfikator instalacji."],
+        ["Jak to wyłączyć", "Otwórz Ustawienia, potem Aplikacje, Symulator Piwa i wyłącz „Udostępniaj statystyki użycia”. Po powrocie do aplikacji przestanie ona wysyłać statystyki i usunie z telefonu identyfikator instalacji."],
         ["Jak długo je trzymamy i jak je usunąć", "Google usuwa dane zdarzeń powiązane z identyfikatorem instalacji najpóźniej po 14 miesiącach. Zbiorcze sumy, które nikogo nie wskazują, mogą zostać dłużej. W sprawie dostępu, usunięcia lub wyjaśnień napisz na adres powyżej. Aplikacja nie wie, kim jesteś, więc możemy nie być w stanie odnaleźć Twoich danych. Możesz też złożyć skargę do Prezesa UODO."],
       ],
       privacyGoogle: "Więcej o tym, jak Google obchodzi się z tymi danymi: ",
