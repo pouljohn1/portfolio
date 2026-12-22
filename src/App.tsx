@@ -9,13 +9,14 @@ import { FamilyGamePage } from "./FamilyGamePage"
 import { LighterPage } from "./LighterPage"
 import { CacheLiftPage } from "./CacheLiftPage"
 
-type Page = "home" | "domalert" | "lighter" | "lighterApp" | "family" | "familyGame" | "cachelift" | "cacheliftPrivacy"
+type Page = "home" | "domalert" | "lighter" | "lighterApp" | "family" | "familyGame" | "cachelift" | "cacheliftPrivacy" | "beer"
 
 function currentPage(pathname: string): Page {
   const path = pathname.replace(/^\/(en|pl)(?=\/|$)/, "").replace(/\/$/, "")
   if (path === "/domalert") return "domalert"
   if (path === "/lighter-support") return "lighter"
   if (path === "/lighter") return "lighterApp"
+  if (path === "/beer-simulator-support") return "beer"
   if (path === "/cachelift") return "cachelift"
   if (path === "/cachelift/privacy") return "cacheliftPrivacy"
   if (path === "/familijna-gra") return "familyGame"
@@ -49,6 +50,7 @@ function localizedPath(locale: Locale, page: Page) {
     domalert: "/domalert",
     lighter: "/lighter-support",
     lighterApp: "/lighter",
+    beer: "/beer-simulator-support",
     cachelift: "/cachelift",
     cacheliftPrivacy: "/cachelift/privacy/",
     family: "/familijna-gra-support",
@@ -79,7 +81,7 @@ export function App() {
 
   return (
     <PageShell locale={locale} page={page}>
-      {page === "cacheliftPrivacy" ? <CacheLiftPrivacyPage locale={locale} /> : page === "cachelift" ? <CacheLiftPage locale={locale} /> : page === "domalert" ? <DomAlertPage locale={locale} /> : page === "lighter" ? <LighterSupportPage locale={locale} /> : page === "lighterApp" ? <LighterPage locale={locale} /> : page === "familyGame" ? <FamilyGamePage locale={locale} /> : page === "family" ? <FamilySupportPage locale={locale} version={familyPolicyVersion(location.pathname)} /> : <HomePage locale={locale} />}
+      {page === "cacheliftPrivacy" ? <CacheLiftPrivacyPage locale={locale} /> : page === "cachelift" ? <CacheLiftPage locale={locale} /> : page === "domalert" ? <DomAlertPage locale={locale} /> : page === "lighter" ? <LighterSupportPage locale={locale} /> : page === "beer" ? <BeerSupportPage locale={locale} /> : page === "lighterApp" ? <LighterPage locale={locale} /> : page === "familyGame" ? <FamilyGamePage locale={locale} /> : page === "family" ? <FamilySupportPage locale={locale} version={familyPolicyVersion(location.pathname)} /> : <HomePage locale={locale} />}
     </PageShell>
   )
 }
@@ -403,6 +405,41 @@ function LighterSupportPage({ locale }: { locale: Locale }) {
       <section>
         <h2 className="mb-4 text-xl font-light text-foreground">{t.requirementsTitle}</h2>
         <ul className="list-outside list-disc space-y-2 pl-5">{t.requirements.map((item) => <li key={item}>{item}</li>)}</ul>
+      </section>
+    </SupportLayout>
+  )
+}
+
+function BeerSupportPage({ locale }: { locale: Locale }) {
+  const t = content[locale].beer
+  return (
+    <SupportLayout locale={locale}>
+      <div>
+        <h1 className="mb-4 text-4xl font-extralight tracking-tight text-foreground md:text-5xl">{t.title}</h1>
+        <p className="text-lg">{t.about}</p>
+      </div>
+      <section>
+        <h2 className="mb-4 text-xl font-light text-foreground">{t.helpTitle}</h2>
+        <ul className="list-outside list-disc space-y-2 pl-5">
+          {t.help.map(([title, description]) => <li key={title}><strong>{title}</strong> {description}</li>)}
+        </ul>
+      </section>
+      <section>
+        <h2 className="mb-4 text-xl font-light text-foreground">{t.contactTitle}</h2>
+        <p>{t.contact}<MailLink />.</p>
+      </section>
+      <section id="policy" className="scroll-mt-8">
+        <h2 className="mb-4 text-xl font-light text-foreground">{t.privacyTitle}</h2>
+        <p className="mb-6 text-sm">{t.privacyUpdated}</p>
+        <div className="space-y-6">
+          {t.privacy.map(([title, text]) => (
+            <div key={title}>
+              <h3 className="mb-1 text-foreground">{title}</h3>
+              <p>{text}</p>
+            </div>
+          ))}
+          <p>{t.privacyGoogle}<GooglePrivacyLink>{t.privacyGoogleLink}</GooglePrivacyLink>.</p>
+        </div>
       </section>
     </SupportLayout>
   )
