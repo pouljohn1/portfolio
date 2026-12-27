@@ -306,6 +306,25 @@ export const content = {
         "Lighter Premium is an auto-renewable subscription. Apple processes the purchase and the payment, and Lighter never receives your payment details. The app checks your subscription status on your device through StoreKit. Lighter's own analytics record only where a purchase screen was opened and whether the purchase succeeded, was restored, cancelled, pending or failed.",
       requirementsTitle: "Requirements",
       requirements: ["iOS 16.0 or later", "iPhone (Real device required for motion-sensing physics)"],
+      // Lighter 3.6: one-time purchase and consent before any statistics. The fields above describe 3.5.4 and stay at /lighter-support/.
+      v36: {
+        about: "Lighter is a realistic virtual lighter for iPhone and iPad. Flip the lid, strike the wheel and watch the flame follow every tilt. There is no real fire in it.",
+        requirements: ["iOS 16.6 or iPadOS 16.6, or later", "iPhone or iPad with motion sensors, so that the flame can follow the tilt"],
+        privacyUpdated: "Last updated: December 27, 2026. Applies to Lighter 3.6 and later.",
+        privacy: [
+          ["Who is responsible", "Paweł Janeczek, the developer of the app. The contact address is above."],
+          ["What stays on your device", "Motion sensor readings only move the flame and the background, and are never saved or sent. Your Studio projects, the photos you use in them and your settings are kept on the device, unless you share a project."],
+          ["What is collected, if you agree", "At first launch, Lighter asks whether you want to share usage statistics and crash reports. It sends none until you agree, and works the same if you refuse. You can change your choice at any time in Settings. If you agree, the data goes to Google (Firebase Analytics and Crashlytics) with a random identifier of this installation. It covers which screens you open, actions such as opening the lid or lighting the flame, whether the lighter was 2D or 3D, saving, sharing and liking, where the purchase screen was opened and how the purchase ended. Firebase adds basic information on its own: when and for how long the app was used, the device model, the versions of iOS and of the app, the language, an approximate location derived from the IP address, and App Store purchases with the product and the price. A crash report describes the state of the app and the device at the moment of the crash."],
+          ["What is not collected", "Statistics and crash reports never include your photos, the names of your projects or links. There are no ads, no advertising identifier, and you are not tracked across apps or websites."],
+          ["Sharing and likes", "When you share a Studio project, its name, appearance and the photos used in it are saved in Apple iCloud, and anyone with the link can open them. A creator name is saved with them: the one you chose in an older version, or else the device name given by iOS, usually just “iPhone” or “iPad”. They stay there until you choose Stop sharing. Likes only change a shared counter for the lighter you like. iCloud connects these records with your iCloud account, but Lighter does not receive the name or email address of that account."],
+          ["Purchases", "Lighter Premium is a one-time purchase. Apple processes the payment, and Lighter never receives your payment details. The app checks on your device, through the App Store, whether you own it."],
+          ["Who else receives the data", "Google, which processes statistics and crash reports for us as the provider of Firebase, on servers that may be outside your country, and Apple, which runs iCloud and the App Store. The data is not sold. The basis for statistics and crash reports is your consent."],
+          ["How to change your mind", "Switch off “Help improve Lighter” in the settings of the app at any time. Lighter then stops sending statistics and crash reports."],
+          ["Access and deletion", "To ask for access, deletion or an explanation, write to the address above. The app does not know who you are, so we may be unable to find data that belongs to you. You may also complain to your data protection authority."],
+        ],
+        privacyGoogle: "More about how Google handles this data: ",
+        privacyGoogleLink: "privacy and security in Firebase",
+      },
     },
     beer: {
       title: "Beer Simulator Support",
@@ -353,7 +372,7 @@ export const content = {
         ["Hold for Twin Jet", "Press and hold the torch button for two roaring jets. Choose a ready-made torch or make your own in Studio."],
         ["Build it in Studio", "Choose 2D or 3D, a flint wheel or Twin Jet. Pick a finish, tint the metal and adjust the flame. Use your photos in 2D designs and share your creations with a link."],
       ],
-      premium: "Most lighters, all backgrounds and Studio are free. Lighter Premium is an optional monthly subscription for every Premium skin, with new skins every month. Sharing designs requires iCloud.",
+      premium: "Most lighters, all backgrounds and Studio are free. Lighter Premium is an optional in-app purchase for every Premium skin. Sharing designs requires iCloud.",
       howTitle: "Flip. Spark. Feel.",
       howSubtitle: "Gestures, sound and haptics.",
       steps: [
@@ -818,6 +837,25 @@ export const content = {
         "Lighter Premium to subskrypcja odnawiana automatycznie. Zakup i płatność obsługuje Apple, a Lighter nigdy nie otrzymuje danych płatniczych. Aplikacja sprawdza status subskrypcji na urządzeniu za pomocą StoreKit. Własna analityka Lightera zapisuje tylko, skąd otwarto ekran zakupu i czy zakup się udał, został przywrócony, anulowany, oczekuje lub się nie powiódł.",
       requirementsTitle: "Wymagania",
       requirements: ["iOS 16.0 lub nowszy", "iPhone (do działania fizyki opartej na ruchu potrzebne jest prawdziwe urządzenie)"],
+      // Lighter 3.6: zakup jednorazowy i zgoda przed statystykami. Pola powyżej opisują 3.5.4 i zostają pod /lighter-support/.
+      v36: {
+        about: "Lighter to realistyczna wirtualna zapalniczka na iPhone’a i iPada. Otwórz klapkę, zakręć krzesiwem i patrz, jak płomień reaguje na każde przechylenie. Nie ma w niej prawdziwego ognia.",
+        requirements: ["iOS 16.6 lub iPadOS 16.6 albo nowszy", "iPhone lub iPad z czujnikami ruchu, żeby płomień reagował na przechylenie"],
+        privacyUpdated: "Ostatnia aktualizacja: 27 grudnia 2026 r. Dotyczy Lightera od wersji 3.6.",
+        privacy: [
+          ["Kto odpowiada za dane", "Paweł Janeczek, twórca aplikacji. Adres do kontaktu jest powyżej."],
+          ["Co zostaje na urządzeniu", "Odczyty czujników ruchu służą tylko do poruszania płomieniem i tłem i nigdy nie są zapisywane ani wysyłane. Projekty ze Studio, użyte w nich zdjęcia i ustawienia są na urządzeniu, chyba że udostępnisz projekt."],
+          ["Co zbieramy, jeśli się zgodzisz", "Przy pierwszym uruchomieniu Lighter pyta, czy chcesz udostępniać statystyki użycia i raporty o awariach. Dopóki się nie zgodzisz, nie wysyła ich, a po odmowie działa tak samo. Wybór możesz zmienić w każdej chwili w Ustawieniach. Jeśli się zgodzisz, dane trafiają do Google (Firebase Analytics i Crashlytics) razem z losowym identyfikatorem instalacji. Obejmują otwierane ekrany, działania takie jak otwarcie klapki czy zapalenie płomienia, to, czy zapalniczka była w 2D czy 3D, zapisywanie, udostępnianie i polubienia oraz to, skąd otwarto ekran zakupu i jak zakup się zakończył. Firebase sam dodaje podstawowe informacje: kiedy i jak długo używano aplikacji, model urządzenia, wersje iOS i aplikacji, język, przybliżoną lokalizację ustaloną na podstawie adresu IP oraz zakupy w App Store z produktem i ceną. Raport o awarii opisuje stan aplikacji i urządzenia w chwili awarii."],
+          ["Czego nie zbieramy", "Statystyki i raporty o awariach nigdy nie zawierają Twoich zdjęć, nazw projektów ani linków. W aplikacji nie ma reklam ani identyfikatora reklamowego i nie śledzimy Cię między aplikacjami ani stronami."],
+          ["Udostępnianie i polubienia", "Gdy udostępnisz projekt ze Studio, jego nazwa, wygląd i użyte zdjęcia są zapisywane w Apple iCloud i może je otworzyć każdy, kto ma link. Razem z nimi zapisywana jest nazwa twórcy: wybrana w starszej wersji albo nazwa urządzenia podana przez iOS, zwykle po prostu „iPhone” lub „iPad”. Zostają tam, dopóki nie wybierzesz opcji zakończenia udostępniania. Polubienie zmienia tylko wspólny licznik przy zapalniczce. iCloud łączy te zapisy z Twoim kontem iCloud, ale Lighter nie otrzymuje imienia ani adresu e-mail z tego konta."],
+          ["Zakupy", "Lighter Premium to zakup jednorazowy. Płatność obsługuje Apple, a Lighter nigdy nie otrzymuje danych płatniczych. Aplikacja sprawdza na urządzeniu, przez App Store, czy masz ten zakup."],
+          ["Kto jeszcze otrzymuje dane", "Google, które przetwarza dla nas statystyki i raporty o awariach jako dostawca Firebase, na serwerach, które mogą być poza Twoim krajem, oraz Apple, które prowadzi iCloud i App Store. Danych nie sprzedajemy. Podstawą statystyk i raportów o awariach jest Twoja zgoda."],
+          ["Jak zmienić zdanie", "W każdej chwili wyłącz „Pomagaj ulepszać Lightera” w ustawieniach aplikacji. Lighter przestanie wtedy wysyłać statystyki i raporty o awariach."],
+          ["Dostęp i usunięcie", "W sprawie dostępu, usunięcia lub wyjaśnień napisz na adres powyżej. Aplikacja nie wie, kim jesteś, więc możemy nie być w stanie odnaleźć Twoich danych. Możesz też złożyć skargę do Prezesa UODO."],
+        ],
+        privacyGoogle: "Więcej o tym, jak Google obchodzi się z tymi danymi: ",
+        privacyGoogleLink: "prywatność i bezpieczeństwo w Firebase",
+      },
     },
     beer: {
       title: "Symulator Piwa: wsparcie",
@@ -865,7 +903,7 @@ export const content = {
         ["Przytrzymaj, by zapalić Twin Jet", "Naciśnij i przytrzymaj przycisk palnika, by uruchomić dwa strumienie ognia. Wybierz gotowy palnik albo zaprojektuj własny w Studio."],
         ["Stwórz własną w Studio", "Wybierz 2D lub 3D, krzesiwo lub Twin Jet. Dobierz wykończenie, kolory metalu i płomień. Użyj zdjęć w projekcie 2D i udostępnij swoje zapalniczki linkiem."],
       ],
-      premium: "Większość zapalniczek, wszystkie tła i Studio są bezpłatne. Opcjonalna miesięczna subskrypcja Lighter Premium odblokowuje wszystkie skórki Premium, a co miesiąc pojawiają się nowe. Udostępnianie projektów wymaga iCloud.",
+      premium: "Większość zapalniczek, wszystkie tła i Studio są bezpłatne. Lighter Premium to opcjonalny zakup w aplikacji, który odblokowuje wszystkie skórki Premium. Udostępnianie projektów wymaga iCloud.",
       howTitle: "Otwórz. Zapal. Poczuj.",
       howSubtitle: "Gesty, dźwięk i haptyka.",
       steps: [

@@ -14,7 +14,7 @@ type Page = "home" | "domalert" | "lighter" | "lighterApp" | "family" | "familyG
 function currentPage(pathname: string): Page {
   const path = pathname.replace(/^\/(en|pl)(?=\/|$)/, "").replace(/\/$/, "")
   if (path === "/domalert") return "domalert"
-  if (path === "/lighter-support") return "lighter"
+  if (path === "/lighter-support" || path === "/lighter-support/3.6") return "lighter"
   if (path === "/lighter") return "lighterApp"
   if (path === "/beer-simulator-support") return "beer"
   if (path === "/cachelift") return "cachelift"
@@ -36,6 +36,11 @@ type FamilyPolicyVersion = "1.0" | (typeof familyPolicyVersions)[number]
 function familyPolicyVersion(pathname: string): FamilyPolicyVersion {
   const path = pathname.replace(/\/$/, "")
   return familyPolicyVersions.find((version) => path.endsWith(`/familijna-gra-support/${version}`)) ?? "1.0"
+}
+
+// Like the family game: /lighter-support/ keeps the policy of the released 3.5.4, and 3.6 links to its own.
+function isLighter36(pathname: string) {
+  return pathname.replace(/\/$/, "").endsWith("/lighter-support/3.6")
 }
 
 function currentLocale(pathname: string): Locale {
@@ -81,7 +86,7 @@ export function App() {
 
   return (
     <PageShell locale={locale} page={page}>
-      {page === "cacheliftPrivacy" ? <CacheLiftPrivacyPage locale={locale} /> : page === "cachelift" ? <CacheLiftPage locale={locale} /> : page === "domalert" ? <DomAlertPage locale={locale} /> : page === "lighter" ? <LighterSupportPage locale={locale} /> : page === "beer" ? <BeerSupportPage locale={locale} /> : page === "lighterApp" ? <LighterPage locale={locale} /> : page === "familyGame" ? <FamilyGamePage locale={locale} /> : page === "family" ? <FamilySupportPage locale={locale} version={familyPolicyVersion(location.pathname)} /> : <HomePage locale={locale} />}
+      {page === "cacheliftPrivacy" ? <CacheLiftPrivacyPage locale={locale} /> : page === "cachelift" ? <CacheLiftPage locale={locale} /> : page === "domalert" ? <DomAlertPage locale={locale} /> : page === "lighter" ? <LighterSupportPage locale={locale} current={isLighter36(location.pathname)} /> : page === "beer" ? <BeerSupportPage locale={locale} /> : page === "lighterApp" ? <LighterPage locale={locale} /> : page === "familyGame" ? <FamilyGamePage locale={locale} /> : page === "family" ? <FamilySupportPage locale={locale} version={familyPolicyVersion(location.pathname)} /> : <HomePage locale={locale} />}
     </PageShell>
   )
 }
@@ -90,7 +95,7 @@ function PageShell({ children, locale, page }: { children: ReactNode; locale: Lo
   const t = content[locale].controls
   const location = useLocation()
   const policyVersion = familyPolicyVersion(location.pathname)
-  const policySuffix = page === "family" && policyVersion !== "1.0" ? `/${policyVersion}` : ""
+  const policySuffix = page === "family" && policyVersion !== "1.0" ? `/${policyVersion}` : isLighter36(location.pathname) ? "/3.6" : ""
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -372,14 +377,15 @@ function CacheLiftPrivacyPage({ locale }: { locale: Locale }) {
   )
 }
 
-function LighterSupportPage({ locale }: { locale: Locale }) {
+function LighterSupportPage({ locale, current }: { locale: Locale; current: boolean }) {
   const t = content[locale].lighter
+  const v36 = t.v36
   return (
     <SupportLayout locale={locale}>
       <h1 className="text-4xl font-extralight tracking-tight text-foreground md:text-5xl">{t.title}</h1>
       <section>
         <h2 className="mb-4 text-xl font-light text-foreground">{t.aboutTitle}</h2>
-        <p>{t.about}</p>
+        <p>{current ? v36.about : t.about}</p>
       </section>
       <section>
         <h2 className="mb-4 text-xl font-light text-foreground">{t.featuresTitle}</h2>
@@ -394,17 +400,34 @@ function LighterSupportPage({ locale }: { locale: Locale }) {
       </section>
       <section id="policy" className="scroll-mt-8">
         <h2 className="mb-4 text-xl font-light text-foreground">{t.privacyTitle}</h2>
-        <p className="mb-4 text-sm">{t.privacyUpdated}</p>
-        <div className="space-y-4">
-          <p>{t.privacyBeforeLink}<GooglePrivacyLink>{t.privacyLink}</GooglePrivacyLink>{t.privacyAfterLink}</p>
-          <p>{t.privacyUsage}</p>
-          <p>{t.privacyLimits}</p>
-          <p>{t.privacyPurchases}</p>
-        </div>
+        {current ? (
+          <>
+            <p className="mb-6 text-sm">{v36.privacyUpdated}</p>
+            <div className="space-y-6">
+              {v36.privacy.map(([title, text]) => (
+                <div key={title}>
+                  <h3 className="mb-1 text-foreground">{title}</h3>
+                  <p>{text}</p>
+                </div>
+              ))}
+              <p>{v36.privacyGoogle}<GooglePrivacyLink>{v36.privacyGoogleLink}</GooglePrivacyLink>.</p>
+            </div>
+          </>
+        ) : (
+          <>
+            <p className="mb-4 text-sm">{t.privacyUpdated}</p>
+            <div className="space-y-4">
+              <p>{t.privacyBeforeLink}<GooglePrivacyLink>{t.privacyLink}</GooglePrivacyLink>{t.privacyAfterLink}</p>
+              <p>{t.privacyUsage}</p>
+              <p>{t.privacyLimits}</p>
+              <p>{t.privacyPurchases}</p>
+            </div>
+          </>
+        )}
       </section>
       <section>
         <h2 className="mb-4 text-xl font-light text-foreground">{t.requirementsTitle}</h2>
-        <ul className="list-outside list-disc space-y-2 pl-5">{t.requirements.map((item) => <li key={item}>{item}</li>)}</ul>
+        <ul className="list-outside list-disc space-y-2 pl-5">{(current ? v36 : t).requirements.map((item) => <li key={item}>{item}</li>)}</ul>
       </section>
     </SupportLayout>
   )
