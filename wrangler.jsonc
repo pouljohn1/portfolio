@@ -5,11 +5,11 @@
   "workers_dev": true,
   "preview_urls": true,
   "routes": [{ "pattern": "pjanecze.xyz", "custom_domain": true }],
-  "main": "workers/video-ranges/index.js",
+  "main": "workers/site/index.js",
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/videos/*"],
+    "run_worker_first": ["/videos/*", "/gra", "/gra/", "/play", "/play/"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "none"
   }

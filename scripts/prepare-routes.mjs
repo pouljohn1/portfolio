@@ -79,11 +79,11 @@ const pages = [
   },
   {
     path: "familijna-gra",
-    name: { pl: "Familijna Gra", en: "Family Showdown" },
+    // Both Polish names: a shared link may open the App Store or Google Play, which use different ones.
+    name: { pl: "Familijna Gra / Co Ludzie Powiedzą?", en: "Family Showdown" },
     defaultLocale: "pl",
-    // The social image is Polish artwork, so the English page has none until an English one exists.
-    image: (locale) => (locale === "pl" ? "https://pjanecze.xyz/images/familijna-gra/social.webp" : null),
-    card: (locale) => (locale === "pl" ? "summary_large_image" : "summary"),
+    image: (locale) => `https://pjanecze.xyz/images/familijna-gra/${locale === "pl" ? "social" : "en-social"}.webp`,
+    card: () => "summary_large_image",
     title: {
       pl: "Familijna Gra i Co Ludzie Powiedzą? — quiz na iPhone’a i Androida",
       en: "Family Showdown - a family guessing game for iPhone and Android",
