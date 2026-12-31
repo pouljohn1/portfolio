@@ -5,7 +5,8 @@ import { content, type Locale } from "./content"
 
 export function LighterPage({ locale }: { locale: Locale }) {
   const t = content[locale].lighterApp
-  const supportPath = `/${locale}/lighter-support`
+  // The policy of the released 3.6; /lighter-support/ stays for apps older than that.
+  const supportPath = `/${locale}/lighter-support/3.6`
 
   return (
     <div className="lighter-app mx-auto max-w-5xl px-6 pb-12 pt-10 md:pt-16">

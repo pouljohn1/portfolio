@@ -38,7 +38,7 @@ function familyPolicyVersion(pathname: string): FamilyPolicyVersion {
   return familyPolicyVersions.find((version) => path.endsWith(`/familijna-gra-support/${version}`)) ?? "1.0"
 }
 
-// Like the family game: /lighter-support/ keeps the policy of the released 3.5.4, and 3.6 links to its own.
+// Like the family game: /lighter-support/ keeps the policy of 3.5.4 and older, and 3.6 links to its own.
 function isLighter36(pathname: string) {
   return pathname.replace(/\/$/, "").endsWith("/lighter-support/3.6")
 }
