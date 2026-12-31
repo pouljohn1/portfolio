@@ -85,12 +85,12 @@ const pages = [
     image: (locale) => (locale === "pl" ? "https://pjanecze.xyz/images/familijna-gra/social.webp" : null),
     card: (locale) => (locale === "pl" ? "summary_large_image" : "summary"),
     title: {
-      pl: "Familijna Gra — Quiz na iPhone’a",
-      en: "Family Showdown - a family guessing game for iPhone",
+      pl: "Familijna Gra i Co Ludzie Powiedzą? — quiz na iPhone’a i Androida",
+      en: "Family Showdown - a family guessing game for iPhone and Android",
     },
     description: {
-      pl: "Familijna Gra - quiz na iPhone’a: pytanie dnia, wyzwania Solo, pojedynki online, gra z botem bez internetu i na telewizorze. Zgaduj odpowiedzi i zdobywaj punkty.",
-      en: "Family Showdown - a family guessing game for iPhone with a Daily Question, Solo challenges, online duels, offline bot matches and play on your TV.",
+      pl: "Familijna Gra na iPhone’a i Co Ludzie Powiedzą? na Androida - quiz: pytanie dnia, wyzwania Solo, pojedynki online, gra z botem bez internetu i na telewizorze. Zgaduj odpowiedzi i zdobywaj punkty.",
+      en: "Family Showdown - a family guessing game for iPhone and Android with a Daily Question, Solo challenges, online duels, offline bot matches and play on your TV.",
     },
   },
   {

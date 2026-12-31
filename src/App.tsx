@@ -164,7 +164,7 @@ function HomePage({ locale }: { locale: Locale }) {
         <h2 className="mb-10 text-xl font-extralight tracking-wide text-muted-foreground">{t.projects}</h2>
         <div className="space-y-4">
           <PortfolioLink href={localizedPath(locale, "domalert")} title="domalert.pl" description={t.domalert} />
-          <PortfolioLink href={localizedPath(locale, "familyGame")} title="Familijna Gra" description={t.family} />
+          <PortfolioLink href={localizedPath(locale, "familyGame")} title={t.familyTitle} description={t.family} />
           <PortfolioLink href={localizedPath(locale, "lighterApp")} title="Lighter Simulator" description={t.lighter} />
           <PortfolioLink href={localizedPath(locale, "cachelift")} title="CacheLift" description={t.cachelift} />
           <PortfolioLink href="https://poliswar.xyz" title="poliswar.xyz" description={t.poliswar} />

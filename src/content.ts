@@ -97,7 +97,7 @@ export const content = {
       cachelift: "CacheLift - a free macOS app to find app caches, old downloads and unused files, review their risks and choose what to clean.",
       cacheliftPrivacy: "Privacy policy for CacheLift and CacheLift Lite, including disk access and optional usage and crash reports.",
       family: "Family Showdown support and privacy policy. Published in Poland as Familijna Gra.",
-      familyGame: "Family Showdown - a family guessing game for iPhone with a Daily Question, Solo challenges, online duels, offline bot matches and play on your TV.",
+      familyGame: "Family Showdown - a family guessing game for iPhone and Android with a Daily Question, Solo challenges, online duels, offline bot matches and play on your TV.",
     },
     controls: {
       language: "Language",
@@ -109,14 +109,15 @@ export const content = {
     home: {
       greeting: "Hey, I'm Pawel",
       introduction:
-        "I build web and mobile apps, from DomAlert to iPhone apps like Family Showdown (Familijna Gra in Poland) and Lighter. I work on frontend at Inter Cars and bring over a decade of experience across iOS, Android, web and backend development.",
+        "I build web and mobile apps, from DomAlert to Family Showdown for iPhone and Android, and Lighter for iPhone. I work on frontend at Inter Cars and bring over a decade of experience across iOS, Android, web and backend development.",
       projects: "Projects",
       work: "Experience",
       connect: "Connect",
       domalert: "Finding and getting notified about best deals on the apartments market.",
       poliswar: "A vibe coded strategic multiplayer game for fun.",
       lighter: "3D lighters, Twin Jet torches and your own designs in Studio. For iPhone and iPad.",
-      family: "An English family guessing game for iPhone. Guess popular answers, play Solo or duel online or against a bot.",
+      familyTitle: "Family Showdown",
+      family: "A family guessing game for iPhone and Android. Guess popular answers, play Solo or duel online or against a bot.",
       cachelift: "A free Mac app to find what takes up space and choose what to clean.",
       experience: [
         {
@@ -397,12 +398,16 @@ export const content = {
     },
     familyGame: {
       title: "Family Showdown",
-      eyebrow: "English edition · Made for iPhone",
+      eyebrow: "English edition · iPhone and Android",
       headline: "What would you answer?",
       introduction: "What can we put on a pizza? What do we take to the beach? Type the answers you think other people would give, reveal the board and play for the points. Play solo, against another family or all together in front of the TV. Family Showdown is a family guessing game in English.",
       download: "Download on the",
       storeUrl: "https://apps.apple.com/us/app/family-showdown-quiz/id6805541234",
-      availability: "Free with an in-app purchase · iOS 17 or later · US App Store",
+      playDownload: "Get it on",
+      playUrl: "https://play.google.com/store/apps/details?id=pl.paweljaneczek.familijnagra&hl=en_US",
+      availability: "Free with an in-app purchase · iOS 17 or later · Android 8.0 or later · App Store and Google Play in the US",
+      androidName: "",
+      footerAndroidName: "",
       highlights: ["Daily Question", "Solo campaign", "Online duels", "Play on TV"],
       heroImage: "en-guess",
       heroAlt: "Family Showdown promotional image with the host and a board asking what we take to the beach",
@@ -433,16 +438,16 @@ export const content = {
         { image: "en-ranking", title: "Climb the leaderboard", description: "Online wins move your family up the ranking, shown with your name and avatar.", alt: "Duel leaderboard with family avatars, names and points" },
       ],
       details: [
-        ["Play on your TV", "Put the board on your TV with Google Cast or AirPlay and host two teams from your phone: the phone is the remote and shows every answer. Take turns starting rounds or start every round with Who's first?, a race to tap the phone. The phone and the TV need the same Wi-Fi network. One match a day is free."],
-        ["Duel", "Play another family online through Game Center, climb the English leaderboard and earn achievements. You can also choose Play locally and face a bot, even offline. A match has up to five rounds, with a tiebreaker if needed."],
-        ["Daily Question", "One new board every day, shared by players using the same language. You get one try and three lives. Build your streak, compare scores on Game Center, see today's leaderboard, share your result and set a reminder. On iOS 26 you can challenge Game Center friends. New boards download over the internet."],
+        ["Play on your TV", "Put the board on your TV with Google Cast, or AirPlay on iPhone, and host two teams from your phone: the phone is the remote and shows every answer. Take turns starting rounds or start every round with Who's first?, a race to tap the phone. The phone and the TV need the same Wi-Fi network. One match a day is free."],
+        ["Duel", "Play another family online, whether they use an iPhone or Android, climb the English leaderboard and earn achievements in Game Center or Play Games. You can also choose Play locally and face a bot, even offline. A match has up to five rounds, with a tiebreaker if needed."],
+        ["Daily Question", "One new board every day, shared by players using the same language. You get one try and three lives. Build your streak, compare scores on Game Center or Play Games, see today's leaderboard, share your result and set a reminder. On iPhone with iOS 26 you can challenge Game Center friends. New boards download over the internet."],
         ["Daily Question archive", "A calendar keeps the editions that have started, with your scores. With Full game you can play the past days you missed. Archive games do not change your streak."],
         ["Solo", "Five chapters and 30 challenges about home, shopping, travel and celebrations. Each chapter ends with a Finale: six boards, one answer for each and 50 seconds for all of them. Play at your own pace, earn up to three stars per challenge, offline and without a family profile."],
         ["Christmas", "A special Christmas chapter in Solo: two challenges are free, and Full game opens the rest and its Finale. From December 10 to January 6 the host wears a Santa hat, snow falls, and the music and app icon go festive."],
         ["Your family, your avatar", "Pick an illustration, an emoji or initials. Your name and avatar show on the Duel and Daily Question leaderboards, where you can also see each family's recent duels. Some avatars unlock with achievements."],
         ["Free to play, one-time Full game", "The whole five-chapter campaign is free: finish a chapter and watch one rewarded ad to open the next. The one-time Full game purchase removes ads, gives unlimited Solo hints and daily TV matches, opens the Christmas chapter and the archive, and adds extra avatars and emoji. One Solo hint a day is free."],
       ],
-      gameLanguage: "Choose English or Polish in Settings. Each board totals 100 points; the points are game values, not poll results. Solo and bot matches work offline. Online play requires internet, Game Center sign-in and a family name reserved through iCloud. Playing on a TV needs a Google Cast or AirPlay device. Rewarded ads require internet.",
+      gameLanguage: "Choose English or Polish in Settings. Each board totals 100 points; the points are game values, not poll results. Solo and bot matches work offline. Online play requires internet and signing in to Game Center on iPhone or Play Games on Android. Playing on a TV needs a Google Cast device, or AirPlay on iPhone. Rewarded ads require internet.",
       footerName: "Family Showdown",
       linksTitle: "Support and privacy",
       support: "Get support",
@@ -467,7 +472,7 @@ export const content = {
       deleteKept: "What we keep: results of matches already played stay in your opponents' match history so their ranking stays correct, without your family name and avatar. Anonymous answer statistics and question ratings cannot be linked to you and are kept. Analytics, crash and ad data are kept by Google under its own retention rules and are not linked to your family name. Copies in our providers' backups disappear when those backups expire.",
       deleteDevice: "Data on your device (Solo progress, settings, family name) is deleted when you uninstall the app or clear its storage. Your Google Play Games and Game Center accounts are managed by Google and Apple in their own settings.",
       privacyTitle: "Privacy Policy",
-      updated: "Last updated: December 21, 2026",
+      updated: "Last updated: December 31, 2026",
       appliesTo: "Applies to the Android app and to iPhone app version",
       ownerTitle: "Who is responsible for the app",
       ownerBeforeEmail:
@@ -476,11 +481,11 @@ export const content = {
       android:
         "This policy covers the iPhone app Familijna Gra (English edition: Family Showdown) and the Android app published on Google Play as Co Ludzie Powiedzą? (English edition: Family Showdown, package pl.paweljaneczek.familijnagra), both made by the same developer. Both apps share the same game and the same data rules, except where this policy says otherwise. Parts about Apple services (iCloud and CloudKit, Game Center, the App Store, AirPlay, App Tracking Transparency and Apple Location Services) apply only to the iPhone app; on Android, the Google services described in this section take their place.",
       androidFeatures:
-        "The Android app offers Solo and Duels, online and against a bot. It has no Daily Question, question ratings, playing on a TV or “Someone's waiting” banner, so the sections about them apply only to the iPhone app. Online Duels on Android work as described in the next paragraph, instead of the Game Center and CloudKit parts of “Data needed for the game”; the app does not use iCloud. Your family name and avatar are stored on your Android device and, once you play online, also in your online profile. Solo campaign progress, hints, unlocked avatars, settings and Full Game ownership are stored on the device.",
+        "The Android app offers the same game as the iPhone app: Solo, Duels online and against a bot, the Daily Question, question ratings, playing on a TV through Google Cast and the “Someone's waiting” banner. The sections about them apply to both apps, with the differences described in this section. Online Duels on Android work as described in the next paragraph, instead of the Game Center and CloudKit parts of “Data needed for the game”; the app does not use iCloud. Your family name and avatar are stored on your Android device and, once you play online, also in your online profile. Solo campaign progress, Daily Question results and streak, hints, unlocked avatars, settings and Full Game ownership are stored on the device. Playing on a TV works as described in “Playing on a TV (Google Cast)”; on Android 17 and later the app asks for the Nearby devices permission to find Cast devices on your Wi-Fi network, and you can change it in Android settings. AirPlay is not available on Android.",
       androidDuels:
         "Duels against the bot run only on your device and send nothing to us. Online Duels require signing in to Play Games. When you play online, the app asks Google for a one-time Play Games authorization code and sends it to our service run by Convex, Inc. in the United States. The service checks the code with Google, receives your Play Games player ID, keeps only a keyed one-way hash of it, and issues a short-lived token that proves who is playing. The app also saves your family name and avatar in your profile in the same service, with a random family ID that stays the same when you change the name. A name can belong to only one family, so nobody else can play under yours. Matches are run by our game server, hosted in Germany. The app sends it the token, your language pool, the answers you type and your other moves, the app version, and the identifiers of questions you played recently, so they are not repeated. The server checks the answers and keeps a match only in memory while it is played; its logs contain no tokens or typed answers. Your opponent, who may play on an iPhone or on Android, sees your family name, avatar and the answers you type during the match. After each match the server saves the result in Convex: both families' names, avatars and family IDs, the hashed player identifiers, the platform (iPhone or Android), the language pool, the question pack, the time, the score and how the match ended. These results make up the online ranking (ranking points and number of matches) and each family's match history. Other players can see your family name, avatar and ranking points on the leaderboard, and the recent duels of each family. Convex and the hosting provider of the game server handle your device's IP address to provide the connection.",
       androidPlayGames:
-        "Google Play Games Services is used for sign-in and achievements. If you use a Play Games profile, Google signs you in and the app receives your Play Games player ID and gamer name; the name is shown in the app's settings. Achievements are reported to Play Games and assigned to your Play Games profile. To keep achievement progress with the right profile, the app stores the player ID on your device. For online Duels, Google confirms the player ID to our service as described above, and we keep only its hash. Who can see your Play Games profile and achievements depends on your Play Games settings. Solo works without signing in.",
+        "Google Play Games Services is used for sign-in, achievements and Daily Question leaderboards. If you use a Play Games profile, Google signs you in and the app receives your Play Games player ID and gamer name; the name is shown in the app's settings. Achievements are reported to Play Games and assigned to your Play Games profile. To keep achievement progress with the right profile, the app stores the player ID on your device. For online Duels, Google confirms the player ID to our service as described above, and we keep only its hash. In the Daily Question, your best streak and your daily and weekly scores are reported to Play Games leaderboards instead of Game Center. If you have an online profile, the score carries a short key derived from your family ID, so the leaderboards can show your family name and avatar from your online profile instead of your gamer name. Other players can see these entries. The Friends view asks for Play Games permission to see your friends list, which the app uses only on your device. Daily Question reminders are local notifications scheduled on your device and send nothing to us. Who can see your Play Games profile and achievements depends on your Play Games settings. Solo works without signing in.",
       androidPurchases:
         "The Full Game is a one-time purchase handled by Google through Google Play Billing. We do not receive card details or a billing address. The app checks with Google Play whether the purchase is active, confirms it with Google Play and stores that information on the device; it does not read the original purchase date. Google Play may also show its own review prompt in the app; we do not learn whether it was shown or what you wrote.",
       androidAds:
@@ -488,7 +493,7 @@ export const content = {
       androidAnalytics:
         "Firebase Analytics and Crashlytics work as described in “Analytics and diagnostics”: Analytics starts disabled, every Google consent type is denied by default, and Analytics is enabled only when Google's consent signal allows it. On Android, Firebase Analytics does not collect the advertising ID or the Android ID; it uses an app instance identifier. Google Analytics may record Google Play purchase events with the product identifier and price instead of App Store ones. We do not send entered answers, family names, player identifiers or card details to Firebase.",
       androidStats:
-        "Answer statistics go to the same Convex service under the rules in “Answer statistics and question ratings”, but only for guesses in Solo (challenges and Finals). They contain no Play Games, Google account, device or match identifier. Like the iPhone app, the Android app downloads question and Solo campaign updates from our content server on Cloudflare; these requests contain no player data, and Cloudflare handles the connection's IP address to deliver them.",
+        "Answer statistics and question ratings go to the same Convex service under the rules in “Answer statistics and question ratings”. They contain no Play Games, Google account, device or match identifier. The “Someone's waiting” banner works as described in “Someone's waiting alerts”, except that instead of Apple's Game Center identity proof the app sends the short-lived token described above, so the service keeps only the hashed Play Games player ID, the language pool and the time. Like the iPhone app, the Android app downloads question, Daily Question and Solo campaign updates from our content server on Cloudflare; these requests contain no player data, and Cloudflare handles the connection's IP address to deliver them.",
       androidStorage:
         "You can remove the Android app's data by uninstalling the app or clearing its storage in Android settings. If Android backup is on, Android may include the app's local data (such as the family name, avatar, Solo progress and settings) in your device backup in your Google account; you manage it in Android backup settings. Google manages your Google account and Play Games data in its own settings, where you can also delete this game's Play Games data. Uninstalling the app does not delete your online profile, ranking or match history; to have them deleted, email me at the address in “Who is responsible for the app”. Results of matches already played may remain in the match history of your opponents.",
       androidLinksBefore: "Read more in the ",
@@ -628,7 +633,7 @@ export const content = {
       cachelift: "CacheLift - darmowa aplikacja na Maca. Znajdź pamięć podręczną aplikacji, stare pobrane pliki i pozostałości, sprawdź ryzyko i wybierz, co usunąć.",
       cacheliftPrivacy: "Polityka prywatności CacheLift i CacheLift Lite, w tym dostęp do dysku oraz opcjonalne raporty o użyciu i awariach.",
       family: "Wsparcie i polityka prywatności aplikacji Familijna Gra.",
-      familyGame: "Familijna Gra - quiz na iPhone’a: pytanie dnia, wyzwania Solo, pojedynki online, gra z botem bez internetu i na telewizorze. Zgaduj odpowiedzi i zdobywaj punkty.",
+      familyGame: "Familijna Gra na iPhone’a i Co Ludzie Powiedzą? na Androida - quiz: pytanie dnia, wyzwania Solo, pojedynki online, gra z botem bez internetu i na telewizorze. Zgaduj odpowiedzi i zdobywaj punkty.",
     },
     controls: {
       language: "Język",
@@ -640,14 +645,15 @@ export const content = {
     home: {
       greeting: "Cześć, jestem Paweł",
       introduction:
-        "Tworzę aplikacje internetowe i mobilne — od DomAlert po Familijną Grę i Lighter na iPhone’a. Na co dzień rozwijam frontend w Inter Cars. Mam ponad dekadę doświadczenia w iOS, Androidzie, aplikacjach webowych i backendzie.",
+        "Tworzę aplikacje internetowe i mobilne — od DomAlert po Familijną Grę na iPhone’a (na Androidzie „Co Ludzie Powiedzą?”) i Lighter na iPhone’a. Na co dzień rozwijam frontend w Inter Cars. Mam ponad dekadę doświadczenia w iOS, Androidzie, aplikacjach webowych i backendzie.",
       projects: "Projekty",
       work: "Doświadczenie",
       connect: "Kontakt",
       domalert: "Wyszukiwanie najlepszych ofert mieszkań i powiadomienia o nowych okazjach.",
       poliswar: "Strategiczna gra wieloosobowa stworzona dla zabawy.",
       lighter: "Zapalniczki 3D, palniki Twin Jet i własne projekty w Studio. Na iPhone’a i iPada.",
-      family: "Quiz po polsku na iPhone’a. Zgaduj popularne odpowiedzi i rywalizuj online lub z botem.",
+      familyTitle: "Familijna Gra",
+      family: "Quiz po polsku na iPhone’a, a na Androidzie jako „Co Ludzie Powiedzą?”. Zgaduj popularne odpowiedzi i rywalizuj online lub z botem.",
       cachelift: "Darmowa aplikacja na Maca. Sprawdź, co zajmuje miejsce, i wybierz, co usunąć.",
       experience: [
         {
@@ -928,12 +934,16 @@ export const content = {
     },
     familyGame: {
       title: "Familijna Gra",
-      eyebrow: "Quiz po polsku · Na iPhone’a",
+      eyebrow: "Quiz po polsku · iPhone i Android",
       headline: "A Ty co wpiszesz?",
       introduction: "Co najczęściej zabierasz na plażę? Jaki składnik kładziesz na pizzę? Zgaduj popularne odpowiedzi, odkrywaj tablicę i zdobywaj punkty dla swojej rodziny. Graj solo, przeciwko innej rodzinie albo wszyscy razem przed telewizorem w kolorowym quizie w klimacie teleturnieju.",
       download: "Pobierz w",
       storeUrl: "https://apps.apple.com/pl/app/familijna-gra-quiz/id6805541234",
-      availability: "Za darmo, z zakupem w aplikacji · iOS 17 lub nowszy · Polski App Store",
+      playDownload: "Pobierz z",
+      playUrl: "https://play.google.com/store/apps/details?id=pl.paweljaneczek.familijnagra&hl=pl",
+      availability: "Za darmo, z zakupem w aplikacji · iOS 17 lub nowszy · Android 8.0 lub nowszy · Polski App Store i Google Play",
+      androidName: "Co Ludzie Powiedzą?",
+      footerAndroidName: "Co Ludzie Powiedzą?",
       highlights: ["Pytanie dnia", "Kampania Solo", "Pojedynki online", "Gra na telewizorze"],
       heroImage: "guess",
       heroAlt: "Grafika Familijnej Gry z prowadzącym i tablicą odpowiedzi na pytanie o rzeczy zabierane na plażę",
@@ -964,16 +974,16 @@ export const content = {
         { image: "ranking", title: "Pnij się w rankingu", description: "Wygrane online przesuwają Twoją rodzinę w górę rankingu, z nazwą i awatarem.", alt: "Ranking pojedynków z awatarami, nazwami rodzin i punktami" },
       ],
       details: [
-        ["Gra na telewizorze", "Wyświetl tablicę na telewizorze przez Google Cast albo AirPlay i prowadź grę dwóch drużyn z telefonu: telefon jest pilotem i pokazuje wszystkie odpowiedzi. Rundy zaczynacie na zmianę albo w trybie „Kto pierwszy?”. Telefon i telewizor muszą być w tej samej sieci Wi-Fi. Jeden mecz dziennie jest za darmo."],
-        ["Pojedynek", "Graj z inną rodziną online przez Game Center, pnij się w polskim rankingu i zdobywaj osiągnięcia. Możesz też wybrać Graj lokalnie i zmierzyć się z botem, również bez internetu. Mecz ma do pięciu rund, a remis rozstrzyga dogrywka."],
-        ["Pytanie dnia", "Codziennie jedna nowa plansza, wspólna dla graczy danego języka. Masz jedną próbę i trzy życia. Buduj serię, porównuj wynik w Game Center, sprawdzaj ranking dnia, udostępniaj wynik i ustaw przypomnienie. Na iOS 26 wyzwiesz znajomych z Game Center. Nowe plansze pobierają się przez internet."],
+        ["Gra na telewizorze", "Wyświetl tablicę na telewizorze przez Google Cast albo, na iPhonie, AirPlay i prowadź grę dwóch drużyn z telefonu: telefon jest pilotem i pokazuje wszystkie odpowiedzi. Rundy zaczynacie na zmianę albo w trybie „Kto pierwszy?”. Telefon i telewizor muszą być w tej samej sieci Wi-Fi. Jeden mecz dziennie jest za darmo."],
+        ["Pojedynek", "Graj online z inną rodziną, na iPhonie albo Androidzie, pnij się w polskim rankingu i zdobywaj osiągnięcia w Game Center lub Grach Play. Możesz też wybrać Graj lokalnie i zmierzyć się z botem, również bez internetu. Mecz ma do pięciu rund, a remis rozstrzyga dogrywka."],
+        ["Pytanie dnia", "Codziennie jedna nowa plansza, wspólna dla graczy danego języka. Masz jedną próbę i trzy życia. Buduj serię, porównuj wynik w Game Center lub Grach Play, sprawdzaj ranking dnia, udostępniaj wynik i ustaw przypomnienie. Na iPhonie z iOS 26 wyzwiesz znajomych z Game Center. Nowe plansze pobierają się przez internet."],
         ["Archiwum pytań dnia", "Kalendarz pokazuje rozpoczęte edycje i Twoje wyniki. W Pełnej grze zagrasz minione dni, które Cię ominęły. Gry z archiwum nie zmieniają serii."],
         ["Solo", "Pięć rozdziałów i 30 wyzwań o domu, zakupach, podróżach i świętowaniu. Każdy rozdział kończy Finał: sześć pytań, po jednej odpowiedzi na każde i 50 sekund na wszystko. Graj we własnym tempie i zdobywaj do trzech gwiazdek za wyzwanie, także bez internetu i profilu rodziny."],
         ["Święta", "Specjalny rozdział „Święta” w Solo: dwa wyzwania za darmo, resztę i finał otwiera Pełna gra. Od 10 grudnia do 6 stycznia prowadzący zakłada czapkę, pada śnieg, a muzyka i ikona są świąteczne."],
         ["Awatar rodziny", "Wybierz ilustrację, emoji albo inicjały. Nazwa i awatar pokazują się w rankingach pojedynków i pytania dnia, gdzie zobaczysz też ostatnie pojedynki każdej rodziny. Niektóre awatary odblokowują osiągnięcia."],
         ["Gra za darmo i Pełna gra", "Cała pięciorozdziałowa kampania jest za darmo: ukończ rozdział i obejrzyj jedną reklamę z nagrodą, żeby otworzyć następny. Jednorazowy zakup Pełnej gry usuwa reklamy, daje podpowiedzi Solo i mecze na telewizorze bez limitu, otwiera rozdział „Święta” i archiwum oraz dodaje awatary i emoji. Jedna podpowiedź Solo dziennie jest darmowa."],
       ],
-      gameLanguage: "W ustawieniach wybierzesz polski lub angielski. Tablica ma łącznie 100 punktów; punkty oznaczają wagę odpowiedzi w grze, a nie wynik sondażu. Solo i mecze z botem działają bez internetu. Gra online wymaga sieci, Game Center i nazwy rodziny zarezerwowanej przez iCloud. Gra na telewizorze wymaga urządzenia z Google Cast lub AirPlay. Reklamy z nagrodą wymagają internetu.",
+      gameLanguage: "W ustawieniach wybierzesz polski lub angielski. Tablica ma łącznie 100 punktów; punkty oznaczają wagę odpowiedzi w grze, a nie wynik sondażu. Solo i mecze z botem działają bez internetu. Gra online wymaga sieci i logowania do Game Center na iPhonie albo Gier Play na Androidzie. Gra na telewizorze wymaga urządzenia z Google Cast, a na iPhonie także AirPlay. Reklamy z nagrodą wymagają internetu.",
       footerName: "Familijna Gra",
       linksTitle: "Pomoc i prywatność",
       support: "Pomoc i kontakt",
@@ -997,7 +1007,7 @@ export const content = {
       deleteKept: "Co zostaje: wyniki rozegranych meczów zostają w historii meczów rywali, aby ich ranking był poprawny, ale bez nazwy i awatara Twojej rodziny. Anonimowe statystyki odpowiedzi i oceny pytań nie dają się z Tobą powiązać i zostają. Dane analityczne, o awariach i reklamowe przechowuje Google według własnych zasad i nie są powiązane z nazwą rodziny. Kopie w kopiach zapasowych naszych dostawców znikają, gdy te kopie wygasną.",
       deleteDevice: "Dane na urządzeniu (postęp Solo, ustawienia, nazwa rodziny) usuniesz, odinstalowując aplikację albo czyszcząc jej pamięć. Kontami Google Play Games i Game Center zarządzają Google i Apple w swoich ustawieniach.",
       privacyTitle: "Polityka prywatności",
-      updated: "Ostatnia aktualizacja: 21 grudnia 2026 r.",
+      updated: "Ostatnia aktualizacja: 31 grudnia 2026 r.",
       appliesTo: "Dotyczy aplikacji na Androida i wersji aplikacji na iPhone'a",
       ownerTitle: "Kto odpowiada za aplikację",
       ownerBeforeEmail:
@@ -1006,11 +1016,11 @@ export const content = {
       android:
         "Ta polityka obejmuje aplikację na iPhone'a Familijna Gra (wersja angielska: Family Showdown) oraz aplikację na Androida opublikowaną w Google Play jako „Co Ludzie Powiedzą?” (wersja angielska: Family Showdown, pakiet pl.paweljaneczek.familijnagra). Obie aplikacje tworzy ten sam deweloper. Obie mają tę samą grę i te same zasady dotyczące danych, chyba że ta polityka mówi inaczej. Fragmenty o usługach Apple (iCloud i CloudKit, Game Center, App Store, AirPlay, App Tracking Transparency i usługi lokalizacji Apple) dotyczą tylko aplikacji na iPhone'a; na Androidzie zastępują je usługi Google opisane w tej części.",
       androidFeatures:
-        "Aplikacja na Androida oferuje tryb Solo i pojedynki, online i z botem. Nie ma pytania dnia, oceny pytań, gry na telewizorze ani banera „Ktoś szuka rywala”, więc części o nich dotyczą tylko aplikacji na iPhone'a. Pojedynki online na Androidzie działają tak, jak opisuje następny akapit, zamiast fragmentów o Game Center i CloudKit z części „Dane potrzebne do gry”; aplikacja nie korzysta z iCloud. Nazwa i awatar rodziny są zapisywane na urządzeniu z Androidem, a po pierwszej grze online także w Twoim profilu online. Postęp kampanii Solo, podpowiedzi, odblokowane awatary, ustawienia i informacja o zakupie Pełnej gry są zapisywane na urządzeniu.",
+        "Aplikacja na Androida oferuje tę samą grę co aplikacja na iPhone'a: Solo, pojedynki online i z botem, pytanie dnia, ocenę pytań, grę na telewizorze przez Google Cast i baner „Ktoś szuka rywala”. Części o nich dotyczą obu aplikacji, z różnicami opisanymi w tej części. Pojedynki online na Androidzie działają tak, jak opisuje następny akapit, zamiast fragmentów o Game Center i CloudKit z części „Dane potrzebne do gry”; aplikacja nie korzysta z iCloud. Nazwa i awatar rodziny są zapisywane na urządzeniu z Androidem, a po pierwszej grze online także w Twoim profilu online. Postęp kampanii Solo, wyniki i seria pytania dnia, podpowiedzi, odblokowane awatary, ustawienia i informacja o zakupie Pełnej gry są zapisywane na urządzeniu. Gra na telewizorze działa tak, jak opisuje część „Gra na telewizorze (Google Cast)”; na Androidzie 17 i nowszym aplikacja prosi o uprawnienie „Urządzenia w pobliżu”, żeby znaleźć urządzenia Cast w Twojej sieci Wi-Fi, a zmienisz je w ustawieniach Androida. AirPlay nie jest dostępny na Androidzie.",
       androidDuels:
         "Pojedynki z botem działają wyłącznie na urządzeniu i nic do nas nie wysyłają. Pojedynki online wymagają zalogowania do Play Games. Gdy grasz online, aplikacja prosi Google o jednorazowy kod autoryzacji Play Games i wysyła go do naszej usługi prowadzonej przez Convex, Inc. w Stanach Zjednoczonych. Usługa sprawdza kod w Google, otrzymuje Twój identyfikator gracza Play Games, przechowuje tylko jego jednokierunkowy skrót z kluczem i wydaje krótkotrwały token potwierdzający, kto gra. Aplikacja zapisuje też w tej usłudze Twój profil z nazwą i awatarem rodziny oraz losowym identyfikatorem rodziny, który nie zmienia się po zmianie nazwy. Nazwa może należeć tylko do jednej rodziny, więc nikt inny nie zagra pod Twoją nazwą. Mecze prowadzi nasz serwer gry działający w Niemczech. Aplikacja wysyła do niego token, pulę językową, wpisywane odpowiedzi i inne ruchy w meczu, wersję aplikacji oraz identyfikatory ostatnio granych pytań, aby się nie powtarzały. Serwer sprawdza odpowiedzi i przechowuje mecz tylko w pamięci na czas gry; jego logi nie zawierają tokenów ani wpisanych odpowiedzi. Rywal, który może grać na iPhonie albo na Androidzie, widzi w trakcie meczu nazwę i awatar Twojej rodziny oraz wpisywane przez Ciebie odpowiedzi. Po każdym meczu serwer zapisuje wynik w Convex: nazwy, awatary i identyfikatory obu rodzin, skróty identyfikatorów graczy, platformę (iPhone albo Android), pulę językową, paczkę pytań, czas, wynik i sposób zakończenia meczu. Z tych wyników powstają ranking online (punkty rankingu i liczba meczów) oraz historia meczów każdej rodziny. Inni gracze widzą w rankingu nazwę, awatar i punkty Twojej rodziny oraz ostatnie pojedynki każdej rodziny. Convex i dostawca hostingu serwera gry przetwarzają adres IP urządzenia, aby obsłużyć połączenie.",
       androidPlayGames:
-        "Usługi gier Google Play (Play Games Services) służą do logowania i osiągnięć. Jeśli korzystasz z profilu Play Games, Google loguje Cię, a aplikacja otrzymuje identyfikator gracza Play Games i nazwę gracza; nazwa jest widoczna w ustawieniach aplikacji. Osiągnięcia są przesyłane do Play Games i przypisane do Twojego profilu Play Games. Aby przypisać postęp osiągnięć do właściwego profilu, aplikacja zapisuje identyfikator gracza na urządzeniu. W pojedynkach online Google potwierdza ten identyfikator naszej usłudze, jak opisuje część o pojedynkach, a my przechowujemy tylko jego skrót. To, kto widzi Twój profil i osiągnięcia Play Games, zależy od ustawień Play Games. Solo działa bez logowania.",
+        "Usługi gier Google Play (Play Games Services) służą do logowania, osiągnięć i rankingów pytania dnia. Jeśli korzystasz z profilu Play Games, Google loguje Cię, a aplikacja otrzymuje identyfikator gracza Play Games i nazwę gracza; nazwa jest widoczna w ustawieniach aplikacji. Osiągnięcia są przesyłane do Play Games i przypisane do Twojego profilu Play Games. Aby przypisać postęp osiągnięć do właściwego profilu, aplikacja zapisuje identyfikator gracza na urządzeniu. W pojedynkach online Google potwierdza ten identyfikator naszej usłudze, jak opisuje część o pojedynkach, a my przechowujemy tylko jego skrót. W pytaniu dnia najlepsza seria oraz wynik dnia i tygodnia trafiają do rankingów Play Games zamiast Game Center. Jeśli masz profil online, wynik zawiera krótki klucz utworzony z identyfikatora rodziny, dzięki czemu rankingi pokazują nazwę i awatar rodziny z Twojego profilu online zamiast nazwy gracza. Te wpisy widzą inni gracze. Widok znajomych prosi o zgodę Play Games na dostęp do listy znajomych, z której aplikacja korzysta tylko na urządzeniu. Przypomnienia o pytaniu dnia to lokalne powiadomienia planowane na urządzeniu i niczego do nas nie wysyłają. To, kto widzi Twój profil i osiągnięcia Play Games, zależy od ustawień Play Games. Solo działa bez logowania.",
       androidPurchases:
         "Pełna gra to jednorazowy zakup obsługiwany przez Google w ramach Google Play Billing. Nie otrzymujemy danych karty ani adresu rozliczeniowego. Aplikacja sprawdza w Google Play, czy zakup jest aktywny, potwierdza go w Google Play i zapisuje tę informację na urządzeniu; nie odczytuje daty pierwotnego zakupu. Google Play może też wyświetlić w aplikacji własną prośbę o ocenę; nie wiemy, czy się pojawiła ani co w niej napisano.",
       androidAds:
@@ -1018,7 +1028,7 @@ export const content = {
       androidAnalytics:
         "Firebase Analytics i Crashlytics działają tak, jak opisuje część „Analityka i diagnostyka”: Analytics jest początkowo wyłączone, wszystkie rodzaje zgód Google są domyślnie odrzucone, a Analytics włącza się tylko wtedy, gdy pozwala na to sygnał zgody Google. Na Androidzie Firebase Analytics nie zbiera identyfikatora reklamowego ani identyfikatora Android ID; korzysta z identyfikatora instancji aplikacji. Google Analytics może rejestrować zdarzenia zakupów Google Play z identyfikatorem produktu i ceną zamiast zdarzeń App Store. Do Firebase nie wysyłamy wpisywanych odpowiedzi, nazw rodzin, identyfikatorów graczy ani danych karty.",
       androidStats:
-        "Statystyki odpowiedzi trafiają do tej samej usługi Convex na zasadach z części „Statystyki odpowiedzi i ocena pytań”, ale tylko dla strzałów w Solo (wyzwania i finały). Nie zawierają identyfikatora Play Games, konta Google, urządzenia ani meczu. Podobnie jak aplikacja na iPhone'a, aplikacja na Androida pobiera aktualizacje pytań i kampanii Solo z naszego serwera treści w Cloudflare; zapytania nie zawierają danych gracza, a Cloudflare przetwarza adres IP połączenia, aby je obsłużyć.",
+        "Statystyki odpowiedzi i oceny pytań trafiają do tej samej usługi Convex na zasadach z części „Statystyki odpowiedzi i ocena pytań”. Nie zawierają identyfikatora Play Games, konta Google, urządzenia ani meczu. Baner „Ktoś szuka rywala” działa tak, jak opisuje część „Powiadomienia „Ktoś szuka rywala””, ale zamiast potwierdzenia tożsamości z Game Center aplikacja wysyła opisany wyżej krótkotrwały token, więc usługa przechowuje tylko skrót identyfikatora gracza Play Games, pulę językową i czas. Podobnie jak aplikacja na iPhone'a, aplikacja na Androida pobiera aktualizacje pytań, pytania dnia i kampanii Solo z naszego serwera treści w Cloudflare; zapytania nie zawierają danych gracza, a Cloudflare przetwarza adres IP połączenia, aby je obsłużyć.",
       androidStorage:
         "Dane aplikacji na Androida usuniesz, odinstalowując aplikację albo czyszcząc jej pamięć w ustawieniach Androida. Jeśli kopia zapasowa Androida jest włączona, system może dołączyć lokalne dane aplikacji (np. nazwę rodziny, awatar, postęp Solo i ustawienia) do kopii zapasowej urządzenia na Twoim koncie Google; zarządzasz nią w ustawieniach kopii zapasowej Androida. Konto Google i dane Play Games są zarządzane przez Google w jego ustawieniach, gdzie możesz też usunąć dane Play Games tej gry. Odinstalowanie aplikacji nie usuwa profilu online, rankingu ani historii meczów; aby je usunąć, napisz do mnie na adres z części „Kto odpowiada za aplikację”. Wyniki rozegranych meczów mogą pozostać w historii meczów Twoich rywali.",
       androidLinksBefore: "Więcej znajdziesz w dokumentach: ",
